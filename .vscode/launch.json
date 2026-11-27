@@ -12,13 +12,13 @@
       "projectName": "neoforge",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@X:\\item-inspects\\neoforge\\build\\moddev\\clientRunProgramArgs.txt"
+        "@${workspaceFolder}/neoforge/build/moddev/clientRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@X:\\item-inspects\\neoforge\\build\\moddev\\clientRunVmArgs.txt",
-        "-Dfml.modFolders\u003ditem_inspects%%X:\\item-inspects\\neoforge\\bin\\main"
+        "@${workspaceFolder}/neoforge/build/moddev/clientRunVmArgs.txt",
+        "-Dfml.modFolders=item_inspects%%${workspaceFolder}/neoforge/bin/main"
       ],
-      "cwd": "${workspaceFolder}\\neoforge\\run",
+      "cwd": "${workspaceFolder}/neoforge/run",
       "env": {},
       "console": "internalConsole",
       "shortenCommandLine": "none"
