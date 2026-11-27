@@ -1,0 +1,12 @@
+import {readFile,writeFile} from 'node:fs/promises';
+const root=new URL('../',import.meta.url);
+let code=await readFile(new URL('blockbench/src/item_inspects_workbench.js',root),'utf8');
+const core=await readFile(new URL('blockbench/item_inspects_core.cjs',root),'utf8');
+const marker="core = require(path.join(rootDir, 'blockbench', 'item_inspects_core.cjs'));";
+if(!code.includes(marker))throw new Error('Missing bundle marker');
+code=code.replace(marker,`core = (function(){const module = {exports:{}};\n${core}\nreturn module.exports;})();`);
+const starter=JSON.parse(await readFile(new URL('blockbench/src/starter-rig.json',root),'utf8'));
+const seedMarker='/*__STARTER_RIG__*/ null';
+if(!code.includes(seedMarker))throw new Error('Missing starter rig marker');
+code=code.replace(seedMarker,JSON.stringify(starter));
+await writeFile(new URL('authoring/item_inspects_workbench.js',root),code);

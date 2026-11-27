@@ -1,0 +1,116 @@
+{
+  "format": 1,
+  "name": "minecraft:apple",
+  "item": "minecraft:apple",
+  "variant": null,
+  "weight": null,
+  "length_seconds": 3,
+  "rest": {
+    "root": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    "right_hand": {
+      "origin": [
+        9,
+        11.264235636489529,
+        30.59152044288991
+      ],
+      "rotation": [
+        125,
+        0,
+        0
+      ]
+    },
+    "left_hand": {
+      "origin": [
+        -9,
+        11.264235636489529,
+        30.59152044288991
+      ],
+      "rotation": [
+        125,
+        0,
+        0
+      ]
+    },
+    "item": {
+      "origin": [
+        9.039,
+        15.682,
+        20.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "tracks": {},
+  "hand_rig": {
+    "source": "runtime_player_model"
+  },
+  "playback": {
+    "end": "return_to_vanilla",
+    "blend_out_seconds": 0,
+    "author_returns_to_rest": true
+  },
+  "preview": {
+    "native_camera": true,
+    "side": "right",
+    "aspect": [
+      16,
+      9
+    ],
+    "camera": [
+      0,
+      24,
+      32.4
+    ],
+    "target": [
+      0,
+      24,
+      0
+    ],
+    "basis": "blockbench_java_display",
+    "calibration": "native_bb_reference_not_game_verified",
+    "world_fov_independent": true,
+    "hand_adjustment": {
+      "outward": 3,
+      "local_down": 2
+    }
+  },
+  "parents": {
+    "right_hand": "root",
+    "left_hand": "root",
+    "item": "root"
+  },
+  "objects": [
+    {
+      "bone": "item",
+      "control": "item",
+      "item": "minecraft:apple",
+      "anchor": {
+        "origin": [
+          9.039,
+          15.682,
+          20.8
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

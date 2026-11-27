@@ -1,0 +1,33 @@
+plugins { id 'net.fabricmc.fabric-loom' }
+base { archivesName = 'item-inspects-fabric' }
+dependencies {
+    minecraft 'com.mojang:minecraft:26.3'
+    implementation 'net.fabricmc:fabric-loader:0.20.1'
+}
+java { toolchain.languageVersion = JavaLanguageVersion.of(25); withSourcesJar() }
+sourceSets.main {
+    java.srcDirs += ['../common/src/main/java', '../shared-client/src/main/java']
+    resources.srcDirs += ['../shared-client/src/main/resources']
+}
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand version: project.version }
+}
+
+// Overlay the selected authoring resource pack when packaging the mod.
+processResources {
+    def packRoot = rootProject.file('authoring/resourcepack')
+    if (packRoot != null) inputs.dir(new File(packRoot, 'assets/item_inspects/inspects')).optional()
+    doLast {
+        if (packRoot != null) {
+            if (!new File(packRoot, 'pack.mcmeta').isFile()) throw new GradleException('Invalid resource pack root: ' + packRoot)
+            copy {
+                from new File(packRoot, 'assets/item_inspects/inspects')
+                into new File(destinationDir, 'assets/item_inspects/inspects')
+            }
+        }
+    }
+}
+
+// Include project license and authorship in distributed artifacts.
+processResources { from(rootProject.file("LICENSE")); from(rootProject.file("NOTICE")) }

@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.iteminspects.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["OptionsMixin", "MinecraftMixin", "HandsRendererMixin", "MapRendererAccessor"],
+  "injectors": {"defaultRequire": 1}
+}

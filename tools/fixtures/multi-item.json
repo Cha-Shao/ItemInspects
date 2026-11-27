@@ -1,0 +1,207 @@
+{
+  "format": 1,
+  "name": "minecraft:apple",
+  "item": "minecraft:apple",
+  "variant": null,
+  "weight": null,
+  "length_seconds": 3,
+  "rest": {
+    "root": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    "right_hand": {
+      "origin": [
+        11,
+        11.26424,
+        30.59152
+      ],
+      "rotation": [
+        125,
+        0,
+        0
+      ]
+    },
+    "left_hand": {
+      "origin": [
+        -11,
+        11.26424,
+        30.59152
+      ],
+      "rotation": [
+        125,
+        0,
+        0
+      ]
+    },
+    "object_3529a32f-b952-eb72-adb4-d0247bf9e92b": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    "object_0ff4d749-2e1b-4824-b0b4-8d14d1f6ca33": {
+      "origin": [
+        10.509,
+        18.85298,
+        22.00974
+      ],
+      "rotation": [
+        -90,
+        -65,
+        90
+      ]
+    },
+    "object_multi-item-2": {
+      "origin": [
+        8,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    "object_multi-ref-2": {
+      "origin": [
+        18.509,
+        18.85298,
+        22.00974
+      ],
+      "rotation": [
+        -90,
+        -65,
+        90
+      ]
+    }
+  },
+  "tracks": {
+    "object_multi-item-2": {
+      "position": [
+        {
+          "time": 1,
+          "value": [
+            0,
+            4,
+            0
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "rotation": []
+    }
+  },
+  "hand_rig": {
+    "source": "runtime_player_model"
+  },
+  "playback": {
+    "end": "return_to_vanilla",
+    "blend_out_seconds": 0,
+    "author_returns_to_rest": true
+  },
+  "preview": {
+    "native_camera": true,
+    "side": "right",
+    "aspect": [
+      16,
+      9
+    ],
+    "camera": [
+      0,
+      24,
+      32.4
+    ],
+    "target": [
+      0,
+      24,
+      0
+    ],
+    "basis": "blockbench_java_display",
+    "calibration": "native_bb_reference_not_game_verified",
+    "world_fov_independent": true,
+    "hand_adjustment": {
+      "outward": 3,
+      "local_down": 2
+    }
+  },
+  "parents": {
+    "right_hand": "root",
+    "left_hand": "root",
+    "object_3529a32f-b952-eb72-adb4-d0247bf9e92b": "root",
+    "object_0ff4d749-2e1b-4824-b0b4-8d14d1f6ca33": "object_3529a32f-b952-eb72-adb4-d0247bf9e92b",
+    "object_multi-item-2": "root",
+    "object_multi-ref-2": "object_multi-item-2"
+  },
+  "objects": [
+    {
+      "bone": "object_0ff4d749-2e1b-4824-b0b4-8d14d1f6ca33",
+      "control": "object_3529a32f-b952-eb72-adb4-d0247bf9e92b",
+      "item": "minecraft:apple",
+      "anchor": {
+        "origin": [
+          10.509,
+          18.85298,
+          22.00974
+        ],
+        "rotation": [
+          -90,
+          -65,
+          90
+        ]
+      }
+    },
+    {
+      "bone": "object_multi-ref-2",
+      "control": "object_multi-item-2",
+      "item": "minecraft:diamond_sword",
+      "anchor": {
+        "origin": [
+          10.509,
+          18.85298,
+          22.00974
+        ],
+        "rotation": [
+          -90,
+          -65,
+          90
+        ]
+      }
+    }
+  ]
+}

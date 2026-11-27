@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[12,)"
+license="GPL-3.0-only"
+
+[[mods]]
+modId="item_inspects"
+version="${version}"
+displayName="Item Inspects"
+authors="Cha_Shao"
+description='''Per-item first-person inspect animations authored in Blockbench.'''
+displayTest="IGNORE_ALL_VERSION"
+
+[[mixins]]
+config="item_inspects.mixins.json"
+
+[[dependencies.item_inspects]]
+modId="neoforge"
+type="required"
+versionRange="[26.3.0.118,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.item_inspects]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"
+ordering="NONE"
+side="CLIENT"

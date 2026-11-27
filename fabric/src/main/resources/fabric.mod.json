@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "item_inspects",
+  "version": "${version}",
+  "name": "Item Inspects",
+  "description": "Per-item first-person inspect animations authored in Blockbench.",
+  "authors": ["Cha_Shao"],
+  "environment": "client",
+  "entrypoints": {"client": ["dev.iteminspects.fabric.ItemInspectsFabric"]},
+  "mixins": ["item_inspects.mixins.json"],
+  "depends": {"fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25"},
+  "license": "GPL-3.0-only"
+}

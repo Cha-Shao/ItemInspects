@@ -1,0 +1,93 @@
+{
+  "format": 1,
+  "name": "minecraft:diamond_sword",
+  "length_seconds": 3,
+  "rest": {
+    "root": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    "right_hand": {
+      "origin": [
+        6,
+        10,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    "left_hand": {
+      "origin": [
+        -6,
+        10,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    "item": {
+      "origin": [
+        6,
+        0,
+        -2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "tracks": {},
+  "item": "minecraft:diamond_sword",
+  "hand_rig": {
+    "source": "runtime_player_model"
+  },
+  "parents": {
+    "right_hand": "root",
+    "left_hand": "root",
+    "item": "root"
+  },
+  "objects": [
+    {
+      "bone": "item",
+      "control": "item",
+      "item": "minecraft:diamond_sword",
+      "anchor": {
+        "origin": [
+          6,
+          0,
+          -2
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "preview": {
+    "basis": "blockbench_java_display",
+    "camera": [
+      0,
+      24,
+      32.4
+    ],
+    "side": "right"
+  }
+}

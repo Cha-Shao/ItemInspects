@@ -1,0 +1,8634 @@
+{
+  "format": 1,
+  "name": "minecraft:diamond",
+  "item": "minecraft:diamond",
+  "variant": null,
+  "weight": null,
+  "length_seconds": 4.5,
+  "rest": {
+    "root": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    "right_hand": {
+      "origin": [
+        11,
+        11.26424,
+        30.59152
+      ],
+      "rotation": [
+        125,
+        0,
+        0
+      ]
+    },
+    "left_hand": {
+      "origin": [
+        -11,
+        11.26424,
+        30.59152
+      ],
+      "rotation": [
+        125,
+        0,
+        0
+      ]
+    },
+    "object_4e942258-e5a6-aaed-fce7-2b007830a712": {
+      "origin": [
+        10.169,
+        18.882,
+        21.93
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    "object_f40d5cf7-312a-f3db-5377-6a171413e40b": {
+      "origin": [
+        10.169,
+        18.882,
+        21.93
+      ],
+      "rotation": [
+        -90,
+        -65,
+        90
+      ]
+    }
+  },
+  "tracks": {
+    "left_hand": {
+      "position": [
+        {
+          "time": 0,
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.25,
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.625,
+          "value": [
+            0,
+            5,
+            -7
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.0416666666666665,
+          "value": [
+            -3,
+            11,
+            -10
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.5416666666666665,
+          "value": [
+            -3,
+            11,
+            -10
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.041666666666667,
+          "value": [
+            0,
+            5,
+            -7
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.5,
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "rotation": [
+        {
+          "time": 0,
+          "value": [
+            0.04155817131732133,
+            0,
+            0
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.016666666666666666,
+          "value": [
+            0.0884019129440316,
+            -0.24302177289340718,
+            -0.1746191556300202
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.03333333333333333,
+          "value": [
+            0.13708179365271655,
+            -0.5010910772440224,
+            -0.36037417684769324
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.05,
+          "value": [
+            0.18768461499975359,
+            -0.7734906155392979,
+            -0.5567989622104187
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.06666666666666667,
+          "value": [
+            0.24029617694299482,
+            -1.0594916044134686,
+            -0.7634210389901201
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.08333333333333333,
+          "value": [
+            0.29500012233627715,
+            -1.3583565653337628,
+            -0.979763485617797
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.1,
+          "value": [
+            0.3518768744677515,
+            -1.6693420808288013,
+            -1.2053467846543668
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.11666666666666667,
+          "value": [
+            0.4110026757524209,
+            -1.9917015052394178,
+            -1.4396905989592137
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.13333333333333333,
+          "value": [
+            0.47244873371244644,
+            -2.3246876182682685,
+            -1.6823154647012049
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.15,
+          "value": [
+            0.5362804784491767,
+            -2.6675552091091004,
+            -1.9327443958234745
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.16666666666666666,
+          "value": [
+            0.6025569339469753,
+            -3.0195635786802875,
+            -2.190504395525772
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.18333333333333332,
+          "value": [
+            0.6713302037871468,
+            -3.379978947491055,
+            -2.455127871260014
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.2,
+          "value": [
+            0.7426450702020228,
+            -3.748076756940662,
+            -2.726153950638815
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.21666666666666667,
+          "value": [
+            0.8165387038977677,
+            -4.123143852391416,
+            -3.003129696528552
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.23333333333333334,
+          "value": [
+            0.893040480718862,
+            -4.504480537150862,
+            -3.2856112204301366
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.25,
+          "value": [
+            0.9721719000492156,
+            -4.891402487530394,
+            -3.573164694039882
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.26666666666666666,
+          "value": [
+            1.0539465988319763,
+            -5.2832425203846025,
+            -3.8653672596220883
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.2833333333333333,
+          "value": [
+            1.1383704542638398,
+            -5.6793522059478105,
+            -4.161807840513388
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.3,
+          "value": [
+            1.2254417675683384,
+            -6.079103320329607,
+            -4.462087853710649
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.31666666666666665,
+          "value": [
+            1.3151515207801623,
+            -6.4818891336707205,
+            -4.765821827068466
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.3333333333333333,
+          "value": [
+            1.4074836981679961,
+            -6.887125531651172,
+            -5.072637924146467
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.35,
+          "value": [
+            1.502415663778979,
+            -7.294251969743318,
+            -5.382178380199966
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.36666666666666664,
+          "value": [
+            1.59991858659378,
+            -7.702732261272729,
+            -5.694099853199189
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.38333333333333336,
+          "value": [
+            1.6999579049170714,
+            -8.112055201954565,
+            -6.008073694093174
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.4,
+          "value": [
+            1.8024938218877207,
+            -8.521735035079683,
+            -6.323786140805292
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.4166666666666667,
+          "value": [
+            1.9074818243510698,
+            -8.931311762905874,
+            -6.640938440659909
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.43333333333333335,
+          "value": [
+            2.014873217780628,
+            -9.340351311043833,
+            -6.959246906095874
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.45,
+          "value": [
+            2.124615670452326,
+            -9.748445553698936,
+            -7.278442908626019
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.4666666666666667,
+          "value": [
+            2.236653760637092,
+            -10.15521220852719,
+            -7.59827281605451
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.48333333333333334,
+          "value": [
+            2.350929521184331,
+            -10.560294610583238,
+            -7.918497877970941
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.5,
+          "value": [
+            2.467382976489805,
+            -10.963361375377694,
+            -8.238894064503882
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.5166666666666667,
+          "value": [
+            2.5859526674768953,
+            -11.364105961426786,
+            -8.559251863242412
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.5333333333333333,
+          "value": [
+            2.7065761608491816,
+            -11.762246142875844,
+            -8.87937603912587
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.55,
+          "value": [
+            2.829190539488057,
+            -12.157523402821043,
+            -9.199085361963784
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.5666666666666667,
+          "value": [
+            2.9537328714624596,
+            -12.549702257855326,
+            -9.518212306084418
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.5833333333333334,
+          "value": [
+            3.0801406556828286,
+            -12.938569524139034,
+            -9.836602726425816
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.6,
+          "value": [
+            3.2083522427577207,
+            -13.32393353496025,
+            -10.154115515181214
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.6166666666666667,
+          "value": [
+            3.3383072301018526,
+            -13.705623319321843,
+            -10.470622242896063
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.6333333333333333,
+          "value": [
+            3.4699468307914954,
+            -14.083487750587723,
+            -10.786006787690045
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.65,
+          "value": [
+            3.603214216064383,
+            -14.457394673657115,
+            -11.100164956047198
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.6666666666666666,
+          "value": [
+            3.738054831722083,
+            -14.827230018528008,
+            -11.413004098385022
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.6833333333333333,
+          "value": [
+            3.874416689006812,
+            -15.192896907474873,
+            -11.72444272238141
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.7,
+          "value": [
+            4.012250630797574,
+            -15.554314762413243,
+            -12.03441010680889
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.7166666666666667,
+          "value": [
+            4.151510574203666,
+            -15.911418418367873,
+            -12.342845918401894
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.7333333333333333,
+          "value": [
+            4.292153730826686,
+            -16.26415724831199,
+            -12.649699834066435
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.75,
+          "value": [
+            4.434140806123225,
+            -16.612494304011005,
+            -12.95493117053352
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.7666666666666667,
+          "value": [
+            4.577436179425735,
+            -16.956405476893135,
+            -13.258508523361572
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.7833333333333333,
+          "value": [
+            4.722008066279718,
+            -17.29587868238651,
+            -13.560409417006746
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.8,
+          "value": [
+            4.867828664827289,
+            -17.630913070613996,
+            -13.860619967508757
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.8166666666666667,
+          "value": [
+            5.014874288018212,
+            -17.961518265822924,
+            -14.159134559179556
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.8333333333333334,
+          "value": [
+            5.163125483462963,
+            -18.287713636454342,
+            -14.455955536537912
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.85,
+          "value": [
+            5.312567142758584,
+            -18.60952759732166,
+            -14.751092912602203
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.8666666666666667,
+          "value": [
+            5.463188602122818,
+            -18.926996944975077,
+            -15.044564094537533
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.8833333333333333,
+          "value": [
+            5.614983736165936,
+            -19.240166226974715,
+            -15.33639362755241
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.9,
+          "value": [
+            5.767951046619311,
+            -19.549087145480794,
+            -15.626612957854045
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.9166666666666666,
+          "value": [
+            5.922093747822621,
+            -19.853817995292484,
+            -15.915260215400426
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.9333333333333333,
+          "value": [
+            6.077419850751586,
+            -20.154423136225734,
+            -16.202380017130135
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.95,
+          "value": [
+            6.233942247354164,
+            -20.450972499513824,
+            -16.48802329131057
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.9666666666666667,
+          "value": [
+            6.39167879694299,
+            -20.743541127738407,
+            -16.77224712361753
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.9833333333333333,
+          "value": [
+            6.550652416383189,
+            -21.032208747652593,
+            -17.05511462554762
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1,
+          "value": [
+            6.710891175807629,
+            -21.31705937513861,
+            -17.336694825767903
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.0166666666666666,
+          "value": [
+            6.872428401594887,
+            -21.598180951446174,
+            -17.61706258502423
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.0333333333333334,
+          "value": [
+            7.035302788355279,
+            -21.875665009786317,
+            -17.896298535263448
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.05,
+          "value": [
+            7.199558521693401,
+            -22.149606371299555,
+            -18.174489043671297
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.0666666666666667,
+          "value": [
+            7.365245413550022,
+            -22.42010286938282,
+            -18.45172620239286
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.0833333333333333,
+          "value": [
+            7.532419051974297,
+            -22.687255101337215,
+            -18.72810784478133
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.1,
+          "value": [
+            7.701140967242437,
+            -22.951166206290832,
+            -19.003737589118128
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.1166666666666667,
+          "value": [
+            7.871478816318859,
+            -23.211941668353514,
+            -19.27872491086179
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.1333333333333333,
+          "value": [
+            8.043506587759207,
+            -23.469689143973255,
+            -19.553185244617254
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.15,
+          "value": [
+            8.217304829273859,
+            -23.724518312483077,
+            -19.82724011717045
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.1666666666666667,
+          "value": [
+            8.392960900318329,
+            -23.976540748852617,
+            -20.101017313109203
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.1833333333333333,
+          "value": [
+            8.570569252246802,
+            -24.225869817689176,
+            -20.37465107475158
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.2,
+          "value": [
+            8.750231738767601,
+            -24.472620587565036,
+            -20.64828233832884
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.2166666666666666,
+          "value": [
+            8.932057959669473,
+            -24.71690976478162,
+            -20.92205900862504
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.2333333333333334,
+          "value": [
+            9.116165641057812,
+            -24.95885564571483,
+            -21.19613627456292
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.25,
+          "value": [
+            9.302681055648101,
+            -25.19857808691754,
+            -21.470676968549366
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.2666666666666666,
+          "value": [
+            9.682921236192323,
+            -25.68992920358208,
+            -22.037283210208376
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.2833333333333334,
+          "value": [
+            10.14180742556473,
+            -26.225002084698726,
+            -22.67889784736582
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.3,
+          "value": [
+            10.68104462544023,
+            -26.80487312719666,
+            -23.400474508409804
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.3166666666666667,
+          "value": [
+            11.30328278532364,
+            -27.430517449433154,
+            -24.20783645412724
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.3333333333333333,
+          "value": [
+            12.012009085180644,
+            -28.102690719600346,
+            -25.107634873412
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.35,
+          "value": [
+            12.811431031981064,
+            -28.821789138438245,
+            -26.10728663572124
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.3666666666666667,
+          "value": [
+            13.706332106575413,
+            -29.587686088433944,
+            -27.214874649436155
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.3833333333333333,
+          "value": [
+            14.701879094912664,
+            -30.39954659926503,
+            -28.43899036153474
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.4,
+          "value": [
+            15.803357096045577,
+            -31.255625029895402,
+            -29.78849393160645
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.4166666666666667,
+          "value": [
+            17.01580541477732,
+            -32.153057639488445,
+            -31.27216408377645
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.4333333333333333,
+          "value": [
+            18.34352660077416,
+            -33.08767020233212,
+            -32.89820806576686
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.45,
+          "value": [
+            19.789444042859532,
+            -34.05383117573302,
+            -34.673604809101754
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.4666666666666666,
+          "value": [
+            21.354293800512128,
+            -35.04439184807101,
+            -36.603264372237476
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.4833333333333334,
+          "value": [
+            23.035657136087913,
+            -36.05076364164223,
+            -38.68900749877245
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.5,
+          "value": [
+            24.826874030257848,
+            -37.063184916645014,
+            -40.92840321167818
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.5166666666666666,
+          "value": [
+            26.715924302114306,
+            -38.07121956191868,
+            -43.31354928892577
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.5333333333333334,
+          "value": [
+            28.684415355954677,
+            -39.064502039376116,
+            -45.82993373751679
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.55,
+          "value": [
+            30.706859388475284,
+            -40.03369633400374,
+            -48.45556028361723
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.5666666666666667,
+          "value": [
+            32.75043621213062,
+            -40.97157433544642,
+            -51.16053545563832
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.5833333333333333,
+          "value": [
+            34.77539833732374,
+            -41.87405664980377,
+            -53.90727669456342
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.6,
+          "value": [
+            36.736172517056374,
+            -42.74101718634844,
+            -56.65140007952003
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.6166666666666667,
+          "value": [
+            38.58306182885238,
+            -43.57665330363815,
+            -59.34319813058757
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.6333333333333333,
+          "value": [
+            40.02604015013103,
+            -44.176735493825,
+            -61.436123939663496
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.65,
+          "value": [
+            41.07484003096226,
+            -44.535817050990005,
+            -62.889543575309744
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.6666666666666667,
+          "value": [
+            41.99196303824308,
+            -44.870974175088605,
+            -64.20707244302442
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.6833333333333333,
+          "value": [
+            42.79060577804541,
+            -45.19004154061881,
+            -65.40436592328612
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.7,
+          "value": [
+            43.482334884301025,
+            -45.49913207586998,
+            -66.49502264724198
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.7166666666666666,
+          "value": [
+            44.077294835468734,
+            -45.803019553666694,
+            -67.49085217209529
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.7333333333333334,
+          "value": [
+            44.584419516581434,
+            -46.105419348671056,
+            -68.40212664614155
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.75,
+          "value": [
+            45.0116381294435,
+            -46.409192380856574,
+            -69.23781082923831
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.7666666666666666,
+          "value": [
+            45.36607188492066,
+            -46.71649074603787,
+            -70.00576966516603
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.7833333333333334,
+          "value": [
+            45.65422118279519,
+            -47.02885868269138,
+            -70.71295518075468
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.8,
+          "value": [
+            45.88214464687513,
+            -47.3472989941599,
+            -71.36557570352505
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.8166666666666667,
+          "value": [
+            46.055632003548475,
+            -47.67231253819848,
+            -71.96925077229291
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.8333333333333333,
+          "value": [
+            46.18037268540508,
+            -48.00391667589395,
+            -72.52915495300431
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.85,
+          "value": [
+            46.262121357848855,
+            -48.3416474605187,
+            -73.05015319956526
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.8666666666666667,
+          "value": [
+            46.30686035187367,
+            -48.6845497092342,
+            -73.53692945201475
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.8833333333333333,
+          "value": [
+            46.32095722868912,
+            -49.03115883205269,
+            -73.99410881880175
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.9,
+          "value": [
+            46.311313374262504,
+            -49.37947830534987,
+            -74.42637190006006
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.9166666666666667,
+          "value": [
+            46.28549662747987,
+            -49.72695689028931,
+            -74.83855754548122
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.9333333333333333,
+          "value": [
+            46.25184757523487,
+            -50.07047002835913,
+            -75.23574764140258
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.95,
+          "value": [
+            46.21954554711943,
+            -50.406310213086805,
+            -75.62332455379965
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.9666666666666666,
+          "value": [
+            46.198616984570116,
+            -50.73019145573736,
+            -76.00698898210905
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.9833333333333334,
+          "value": [
+            46.199866502972384,
+            -51.03727315722656,
+            -76.39272382682334
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2,
+          "value": [
+            46.23471066576422,
+            -51.322208704945375,
+            -76.78668914368839
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.0166666666666666,
+          "value": [
+            46.31489751625402,
+            -51.57922387762614,
+            -77.19503546404098
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.033333333333333,
+          "value": [
+            46.45210252064841,
+            -51.80222959944484,
+            -77.62362883034844
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.05,
+          "value": [
+            46.57391908656463,
+            -51.92431099891249,
+            -77.90992832650073
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.066666666666667,
+          "value": [
+            46.62981553200297,
+            -51.97408418007029,
+            -78.03361287394999
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.0833333333333335,
+          "value": [
+            46.68468014243172,
+            -52.02279161466324,
+            -78.1548771455945
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.1,
+          "value": [
+            46.738497543324236,
+            -52.070428617140045,
+            -78.27369551245157
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.1166666666666667,
+          "value": [
+            46.79125259680605,
+            -52.116990628509825,
+            -78.39004279159151
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.1333333333333333,
+          "value": [
+            46.842930409494194,
+            -52.16247321546624,
+            -78.50389425617098
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.15,
+          "value": [
+            46.89351634023199,
+            -52.20687206949154,
+            -78.615225645296
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.1666666666666665,
+          "value": [
+            46.94299600771019,
+            -52.25018300594201,
+            -78.72401317370503
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.183333333333333,
+          "value": [
+            46.99135529797296,
+            -52.29240196311846,
+            -78.83023354127208
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.2,
+          "value": [
+            47.03858037180013,
+            -52.333525001323174,
+            -78.93386394232091
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.216666666666667,
+          "value": [
+            47.08465767196331,
+            -52.37354830190747,
+            -79.03488207475004
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.2333333333333334,
+          "value": [
+            47.129573930348926,
+            -52.41246816631055,
+            -79.13326614896049
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.25,
+          "value": [
+            47.173316174943004,
+            -52.45028101509409,
+            -79.22899489658354
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.2666666666666666,
+          "value": [
+            47.215871736675005,
+            -52.486983386973655,
+            -79.32204757900591
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.283333333333333,
+          "value": [
+            47.2572282561135,
+            -52.522571937849605,
+            -79.412403995685
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.3,
+          "value": [
+            47.29737369000997,
+            -52.55704343984088,
+            -79.50004449225322
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.316666666666667,
+          "value": [
+            47.33629631768656,
+            -52.590394780322704,
+            -79.58494996840612
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.3333333333333335,
+          "value": [
+            47.37398474726306,
+            -52.62262296097095,
+            -79.66710188557137
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.35,
+          "value": [
+            47.41042792171809,
+            -52.65372509681631,
+            -79.74648227435449
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.3666666666666667,
+          "value": [
+            47.44561512478175,
+            -52.68369841530874,
+            -79.82307374175856
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.3833333333333333,
+          "value": [
+            47.479535986654135,
+            -52.71254025539651,
+            -79.89685947817478
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.4,
+          "value": [
+            47.51218048954725,
+            -52.740248066619365,
+            -79.9678232641394
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.4166666666666665,
+          "value": [
+            47.54353897304444,
+            -52.76681940822061,
+            -80.03594947685568
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.433333333333333,
+          "value": [
+            47.57360213927678,
+            -52.79225194827753,
+            -80.10122309647745
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.45,
+          "value": [
+            47.60236105790929,
+            -52.81654346285392,
+            -80.16362971215041
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.466666666666667,
+          "value": [
+            47.62980717093631,
+            -52.83969183517569,
+            -80.22315552781053
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.4833333333333334,
+          "value": [
+            47.65593229728131,
+            -52.86169505483137,
+            -80.27978736773518
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.5,
+          "value": [
+            47.68072863719914,
+            -52.88255121699938,
+            -80.33351268184609
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.5166666666666666,
+          "value": [
+            47.70418877647574,
+            -52.902258521703786,
+            -80.38431955076018
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.533333333333333,
+          "value": [
+            47.72630569042484,
+            -52.92081527309955,
+            -80.43219669058792
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.55,
+          "value": [
+            47.74707274767739,
+            -52.93821987878971,
+            -80.47713345747577
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.566666666666667,
+          "value": [
+            47.76648371376145,
+            -52.95447084917487,
+            -80.51911985189173
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.5833333333333335,
+          "value": [
+            47.784532754470256,
+            -52.96956679683709,
+            -80.55814652265123
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.6,
+          "value": [
+            47.80121443901654,
+            -52.98350643595887,
+            -80.59420477068274
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.6166666666666667,
+          "value": [
+            47.816523742969785,
+            -52.99628858177903,
+            -80.6272865525307
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.6333333333333333,
+          "value": [
+            47.83045605097587,
+            -53.00791215008587,
+            -80.65738448359451
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.65,
+          "value": [
+            47.84300715925631,
+            -53.01837615674914,
+            -80.68449184110244
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.6666666666666665,
+          "value": [
+            47.854173277885764,
+            -53.027679717291534,
+            -80.70860256681928
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.683333333333333,
+          "value": [
+            47.863951032846145,
+            -53.03582204650064,
+            -80.72971126948607
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.7,
+          "value": [
+            47.87233746785604,
+            -53.04280245808227,
+            -80.74781322699172
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.716666666666667,
+          "value": [
+            47.879330045974044,
+            -53.048620364354875,
+            -80.76290438827424
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.7333333333333334,
+          "value": [
+            47.88492665097528,
+            -53.05327527598757,
+            -80.77498137495303
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.75,
+          "value": [
+            47.88912558849956,
+            -53.05676680178022,
+            -80.78404148268912
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.7666666666666666,
+          "value": [
+            47.89192558697149,
+            -53.05909464848737,
+            -80.79008268227487
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.783333333333333,
+          "value": [
+            47.893325798290185,
+            -53.06025862068562,
+            -80.79310362045067
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.8,
+          "value": [
+            47.893325798290185,
+            -53.06025862068562,
+            -80.79310362045067
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.816666666666667,
+          "value": [
+            47.89192558697149,
+            -53.05909464848737,
+            -80.79008268227487
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.8333333333333335,
+          "value": [
+            47.88912558849956,
+            -53.05676680178022,
+            -80.78404148268912
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.85,
+          "value": [
+            47.88492665097528,
+            -53.05327527598757,
+            -80.77498137495303
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.8666666666666667,
+          "value": [
+            47.879330045974044,
+            -53.048620364354875,
+            -80.76290438827424
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.8833333333333333,
+          "value": [
+            47.87233746785604,
+            -53.04280245808227,
+            -80.74781322699172
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.9,
+          "value": [
+            47.863951032846145,
+            -53.03582204650064,
+            -80.72971126948607
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.9166666666666665,
+          "value": [
+            47.854173277885764,
+            -53.027679717291534,
+            -80.70860256681928
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.933333333333333,
+          "value": [
+            47.84300715925631,
+            -53.01837615674914,
+            -80.68449184110244
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.95,
+          "value": [
+            47.83045605097587,
+            -53.00791215008587,
+            -80.65738448359451
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.966666666666667,
+          "value": [
+            47.816523742969785,
+            -52.99628858177903,
+            -80.6272865525307
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.9833333333333334,
+          "value": [
+            47.80121443901654,
+            -52.98350643595887,
+            -80.59420477068274
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3,
+          "value": [
+            47.78453275447022,
+            -52.96956679683707,
+            -80.55814652265117
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.0166666666666666,
+          "value": [
+            47.76648371376145,
+            -52.95447084917487,
+            -80.51911985189173
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.033333333333333,
+          "value": [
+            47.74707274767739,
+            -52.93821987878971,
+            -80.47713345747577
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.05,
+          "value": [
+            47.72630569042484,
+            -52.92081527309955,
+            -80.43219669058792
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.066666666666667,
+          "value": [
+            47.70418877647574,
+            -52.902258521703786,
+            -80.38431955076018
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.0833333333333335,
+          "value": [
+            47.68072863719914,
+            -52.88255121699938,
+            -80.33351268184609
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.1,
+          "value": [
+            47.65593229728134,
+            -52.86169505483136,
+            -80.27978736773518
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.1166666666666667,
+          "value": [
+            47.62980717093631,
+            -52.83969183517569,
+            -80.22315552781053
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.1333333333333333,
+          "value": [
+            47.60236105790926,
+            -52.816543462853886,
+            -80.16362971215034
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.15,
+          "value": [
+            47.57360213927678,
+            -52.79225194827753,
+            -80.10122309647745
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.1666666666666665,
+          "value": [
+            47.54353897304444,
+            -52.76681940822061,
+            -80.03594947685568
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.183333333333333,
+          "value": [
+            47.51218048954725,
+            -52.740248066619365,
+            -79.9678232641394
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.2,
+          "value": [
+            47.479535986654184,
+            -52.71254025539648,
+            -79.89685947817475
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.216666666666667,
+          "value": [
+            47.44561512478175,
+            -52.68369841530874,
+            -79.82307374175856
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.2333333333333334,
+          "value": [
+            47.41042792171814,
+            -52.653725096816274,
+            -79.7464822743545
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.25,
+          "value": [
+            47.37398474726306,
+            -52.62262296097095,
+            -79.66710188557137
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.2666666666666666,
+          "value": [
+            47.33629631768656,
+            -52.59039478032275,
+            -79.58494996840618
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.283333333333333,
+          "value": [
+            47.29737369000992,
+            -52.5570434398409,
+            -79.5000444922532
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.3,
+          "value": [
+            47.2572282561135,
+            -52.522571937849605,
+            -79.412403995685
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.316666666666667,
+          "value": [
+            47.21587173667504,
+            -52.486983386973606,
+            -79.32204757900588
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.3333333333333335,
+          "value": [
+            47.173316174943004,
+            -52.45028101509409,
+            -79.22899489658354
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.35,
+          "value": [
+            47.1295739303489,
+            -52.41246816631055,
+            -79.13326614896043
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.3666666666666667,
+          "value": [
+            47.084657671963335,
+            -52.37354830190745,
+            -79.03488207475004
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.3833333333333333,
+          "value": [
+            47.03858037180013,
+            -52.33352500132321,
+            -78.93386394232097
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.4,
+          "value": [
+            46.99135529797296,
+            -52.29240196311846,
+            -78.83023354127208
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.4166666666666665,
+          "value": [
+            46.94299600771019,
+            -52.25018300594201,
+            -78.72401317370503
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.433333333333333,
+          "value": [
+            46.893516340232026,
+            -52.2068720694915,
+            -78.61522564529596
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.45,
+          "value": [
+            46.84293040949422,
+            -52.16247321546626,
+            -78.50389425617102
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.466666666666667,
+          "value": [
+            46.791252596806004,
+            -52.11699062850986,
+            -78.3900427915915
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.4833333333333334,
+          "value": [
+            46.738497543324236,
+            -52.070428617140045,
+            -78.27369551245157
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.5,
+          "value": [
+            46.68468014243172,
+            -52.02279161466324,
+            -78.1548771455945
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.5166666666666666,
+          "value": [
+            46.62981553200289,
+            -51.97408418007027,
+            -78.03361287394989
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.533333333333333,
+          "value": [
+            46.57391908656463,
+            -51.92431099891249,
+            -77.90992832650073
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.55,
+          "value": [
+            46.468562775004614,
+            -51.82036886404104,
+            -77.66434457006305
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.566666666666667,
+          "value": [
+            46.36130829356573,
+            -51.649316789750365,
+            -77.33336057903288
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.5833333333333335,
+          "value": [
+            46.30915590711856,
+            -51.46140921787626,
+            -77.04200737252185
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.6,
+          "value": [
+            46.30335483550922,
+            -51.25827436982098,
+            -76.78231783381058
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.6166666666666667,
+          "value": [
+            46.33523937216779,
+            -51.041432866059665,
+            -76.54640887946805
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.6333333333333333,
+          "value": [
+            46.396305719728694,
+            -50.81232950719857,
+            -76.32656431150843
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.65,
+          "value": [
+            46.478274647061056,
+            -50.57235691891002,
+            -76.11530188549322
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.6666666666666665,
+          "value": [
+            46.5731411495434,
+            -50.32287115536754,
+            -75.90542582209362
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.683333333333333,
+          "value": [
+            46.673212178916025,
+            -50.06519967508918,
+            -75.69006590938189
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.7,
+          "value": [
+            46.77113346495819,
+            -49.80064233374801,
+            -75.46270432817342
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.716666666666667,
+          "value": [
+            46.85990647070321,
+            -49.53046618904528,
+            -75.21719137529146
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.7333333333333334,
+          "value": [
+            46.932896589061635,
+            -49.25589499279511,
+            -74.94775134291432
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.75,
+          "value": [
+            46.98383378161334,
+            -48.97809426567475,
+            -74.64897991639971
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.7666666666666666,
+          "value": [
+            47.00680696121216,
+            -48.698152822445365,
+            -74.31583455973968
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.783333333333333,
+          "value": [
+            46.996253514003584,
+            -48.41706155234042,
+            -73.9436194526076
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.8,
+          "value": [
+            46.94694543359086,
+            -48.13569017356739,
+            -73.52796661652866
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.816666666666667,
+          "value": [
+            46.85397359541766,
+            -47.854762585105696,
+            -73.06481491577414
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.8333333333333335,
+          "value": [
+            46.71273173202641,
+            -47.574831345249116,
+            -72.55038864103382
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.85,
+          "value": [
+            46.518901681241545,
+            -47.29625172573266,
+            -71.98117738316796
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.8666666666666667,
+          "value": [
+            46.26844147183884,
+            -47.01915573273083,
+            -71.35391888357974
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.8833333333333333,
+          "value": [
+            45.95757778613172,
+            -46.743426460135005,
+            -70.66558650904994
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.9,
+          "value": [
+            45.582804294596826,
+            -46.468673153519504,
+            -69.91338294146433
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.9166666666666665,
+          "value": [
+            45.14088728837103,
+            -46.19420742070323,
+            -69.09474159156026
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.933333333333333,
+          "value": [
+            44.62887992991932,
+            -45.91902113053911,
+            -68.20733712985052
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.95,
+          "value": [
+            44.04414628296145,
+            -45.64176669679986,
+            -67.24910636011661
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.966666666666667,
+          "value": [
+            43.384396046203996,
+            -45.36074064669437,
+            -66.21828041774181
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.9833333333333334,
+          "value": [
+            42.64773057258895,
+            -45.07387161691726,
+            -65.11342892759154
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4,
+          "value": [
+            41.832700274748284,
+            -44.77871419114467,
+            -63.93351627188278
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.016666666666667,
+          "value": [
+            40.93837286761119,
+            -44.472450270223426,
+            -62.677969466355684
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.033333333333333,
+          "value": [
+            39.96441105818473,
+            -44.15189991851053,
+            -61.34675629972378
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.05,
+          "value": [
+            38.70243569545255,
+            -43.605674336738176,
+            -59.48876087379232
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.066666666666666,
+          "value": [
+            37.14643638859761,
+            -42.83831761036834,
+            -57.1332352068813
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.083333333333333,
+          "value": [
+            35.52823126490115,
+            -42.05733727700338,
+            -54.7677452337502
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.1,
+          "value": [
+            33.876487998875824,
+            -41.26152704751201,
+            -52.42138341213142
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.116666666666666,
+          "value": [
+            32.21731214884867,
+            -40.45167974486987,
+            -50.119838967710734
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.133333333333334,
+          "value": [
+            30.573620374380592,
+            -39.63036303395494,
+            -47.88489198767152
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.15,
+          "value": [
+            28.964752210856467,
+            -38.80155853035457,
+            -45.73414940970533
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.166666666666667,
+          "value": [
+            27.406335774122848,
+            -37.97022881203482,
+            -43.68103311865264
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.183333333333334,
+          "value": [
+            25.91038458552476,
+            -37.14187373324736,
+            -41.7349929598908
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.2,
+          "value": [
+            24.48557666772106,
+            -36.32212519779444,
+            -39.901892365043786
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.216666666666667,
+          "value": [
+            23.137655519019074,
+            -35.516412668992814,
+            -38.18450375371279
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.233333333333333,
+          "value": [
+            21.8698936427027,
+            -34.72971455514804,
+            -36.58305295722483
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.25,
+          "value": [
+            20.68356879517083,
+            -33.966396341901365,
+            -35.09576233129935
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.266666666666667,
+          "value": [
+            19.578416475695384,
+            -33.23012644686682,
+            -33.719356370251916
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.283333333333333,
+          "value": [
+            18.55303578884487,
+            -32.523855347832956,
+            -32.44950784336392
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.3,
+          "value": [
+            17.60523744321324,
+            -31.849841802790994,
+            -31.281214508380984
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.316666666666666,
+          "value": [
+            16.732331369020965,
+            -31.209710803995513,
+            -30.20910539313966
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.333333333333333,
+          "value": [
+            15.931357209991896,
+            -30.604530183025666,
+            -29.227681471257345
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.35,
+          "value": [
+            15.199264233579083,
+            -30.034895632811086,
+            -28.331498790623264
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.366666666666666,
+          "value": [
+            14.533048645993459,
+            -29.50101674623089,
+            -27.515303419200674
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.383333333333334,
+          "value": [
+            13.92985651304272,
+            -29.002799157718616,
+            -26.774127602471037
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.4,
+          "value": [
+            13.387059981346718,
+            -28.5399198758889,
+            -26.103355813173486
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.416666666666667,
+          "value": [
+            12.902313638376684,
+            -28.11189439750853,
+            -25.49876830617506
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.433333333333334,
+          "value": [
+            12.473596892241929,
+            -27.718135250051496,
+            -24.956568628720962
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.45,
+          "value": [
+            12.099247345418096,
+            -27.358002303710094,
+            -24.473400436390857
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.466666666666667,
+          "value": [
+            11.777989365465189,
+            -27.03084560995401,
+            -24.046358013269312
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.483333333333333,
+          "value": [
+            11.508961462359304,
+            -26.736041739170986,
+            -23.672994130332665
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.5,
+          "value": [
+            11.29174568491412,
+            -26.47302466651073,
+            -23.35132831166797
+          ],
+          "interpolation": "linear",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "object_4e942258-e5a6-aaed-fce7-2b007830a712": {
+      "position": [
+        {
+          "time": 0,
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.5,
+          "value": [
+            -10,
+            1,
+            0
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.625,
+          "value": [
+            -10,
+            2,
+            0
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.0416666666666665,
+          "value": [
+            -13,
+            5,
+            -2
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.5416666666666665,
+          "value": [
+            -13,
+            5,
+            -2
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.041666666666667,
+          "value": [
+            -10,
+            1,
+            0
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.5,
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "rotation": [
+        {
+          "time": 0,
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 0.5,
+          "value": [
+            -44.7418,
+            85.5054,
+            -69.4655
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.25,
+          "value": [
+            -44.7418,
+            85.5054,
+            -69.4655
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 1.625,
+          "value": [
+            -113.3651,
+            61.643,
+            -136.7008
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 2.0416666666666665,
+          "value": [
+            -44.7418,
+            85.5054,
+            -84.4655
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 3.5416666666666665,
+          "value": [
+            -44.74,
+            85.51,
+            -84.47
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.041666666666667,
+          "value": [
+            -44.7418,
+            85.5054,
+            -69.4655
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "time": 4.5,
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "interpolation": "catmullrom",
+          "bezier_left_time": [
+            -0.1,
+            -0.1,
+            -0.1
+          ],
+          "bezier_right_time": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "bezier_left_value": [
+            0,
+            0,
+            0
+          ],
+          "bezier_right_value": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "hand_rig": {
+    "source": "runtime_player_model"
+  },
+  "playback": {
+    "end": "return_to_vanilla",
+    "blend_out_seconds": 0,
+    "author_returns_to_rest": true
+  },
+  "preview": {
+    "side": "right",
+    "native_camera": true,
+    "camera": [
+      0,
+      24,
+      32.4
+    ],
+    "target": [
+      0,
+      24,
+      0
+    ],
+    "basis": "blockbench_java_display",
+    "world_fov_independent": true,
+    "aspect": [
+      16,
+      9
+    ]
+  },
+  "parents": {
+    "right_hand": "root",
+    "left_hand": "root",
+    "object_4e942258-e5a6-aaed-fce7-2b007830a712": "root",
+    "object_f40d5cf7-312a-f3db-5377-6a171413e40b": "object_4e942258-e5a6-aaed-fce7-2b007830a712"
+  },
+  "objects": [
+    {
+      "bone": "object_f40d5cf7-312a-f3db-5377-6a171413e40b",
+      "control": "object_4e942258-e5a6-aaed-fce7-2b007830a712",
+      "item": "minecraft:diamond",
+      "anchor": {
+        "origin": [
+          10.169,
+          18.882,
+          21.93
+        ],
+        "rotation": [
+          -90,
+          -65,
+          90
+        ]
+      }
+    }
+  ]
+}
