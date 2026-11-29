@@ -49,8 +49,8 @@ docs/                      使用、创作和开发文档
 
 ## 维护与分发
 
-修改源码后请重新生成 AIO 插件，并运行相关检查，具体命令见开发文档。分发修改后的代码或二进制时请遵守 [GPL-3.0](LICENSE)，并保留作者和许可证信息。许可证覆盖本项目原创代码；Minecraft、Blockbench、加载器及第三方素材仍遵循各自许可。
+修改源码后请重新生成 AIO 插件，并运行相关检查，具体命令见开发文档。分发修改后的代码或二进制时请遵守 [AGPL-3.0](LICENSE)，并保留作者和许可证信息。许可证覆盖本项目原创代码；Minecraft、Blockbench、加载器及第三方素材仍遵循各自许可。
 
 请自行通过官方启动器合法安装 Minecraft: Java Edition，并选择本机客户端 JAR。插件读取其中的模型和贴图，仅用于本地动画创作预览。本项目不提供 Minecraft 客户端或原版资源下载。分享 BB 工程前，请移除未获再分发许可的内嵌素材；客户端 JAR、提取出的原版素材及含有这些素材的工程，不应随仓库或发布包分发，除非已获得相应许可。
 
-GPL-3.0 不授予 Minecraft 代码、贴图、模型或其他第三方素材的使用和再分发权利。使用 Minecraft 及其资源仍须遵守 [Minecraft EULA](https://www.minecraft.net/en-us/eula) 和 [Minecraft 使用指南](https://www.minecraft.net/en-us/usage-guidelines)。
+AGPL-3.0 不授予 Minecraft 代码、贴图、模型或其他第三方素材的使用和再分发权利。使用 Minecraft 及其资源仍须遵守 [Minecraft EULA](https://www.minecraft.net/en-us/eula) 和 [Minecraft 使用指南](https://www.minecraft.net/en-us/usage-guidelines)。

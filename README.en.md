@@ -38,6 +38,6 @@ Automatic Blockbench references currently support single-layer generated/handhel
 
 Run `node tools/build-workbench.mjs` to rebuild the standalone plugin and `node tools/workbench.test.cjs` for exporter checks. See the [development guide (Chinese)](docs/development.md) for mod builds and Java checks.
 
-Original project code is licensed under [GPL-3.0](LICENSE). Minecraft, Blockbench, loaders, and third-party assets retain their own licenses. Obtain Minecraft through the official launcher; this repository does not distribute its client JAR or extracted assets. Remove assets you lack permission to redistribute before sharing Blockbench projects.
+Original project code is licensed under [AGPL-3.0](LICENSE). Minecraft, Blockbench, loaders, and third-party assets retain their own licenses. Obtain Minecraft through the official launcher; this repository does not distribute its client JAR or extracted assets. Remove assets you lack permission to redistribute before sharing Blockbench projects.
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.

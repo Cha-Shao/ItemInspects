@@ -9,5 +9,5 @@
   "entrypoints": {"client": ["dev.iteminspects.fabric.ItemInspectsFabric"]},
   "mixins": ["item_inspects.mixins.json"],
   "depends": {"fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25"},
-  "license": "GPL-3.0-only"
+  "license": "AGPL-3.0-only"
 }

@@ -1,6 +1,6 @@
 # Blockbench 插件源码
 
-作者：Cha_Shao · GPL-3.0-only。
+作者：Cha_Shao · AGPL-3.0-only。
 
 使用者安装 `authoring/item_inspects_workbench.js`，无需安装此目录。创作步骤见 [创作流程](../docs/authoring.md)。
 
@@ -17,7 +17,7 @@ authoring/item_inspects_workbench.js       生成的 AIO 安装文件
 
 核心 CJS 与初始骨架在打包时内嵌，运行时不读取 `blockbench` 目录。`path`、`fs` 和 Blockbench API 由桌面环境提供。物品素材由使用者选择的 JAR 提供，不随插件附带客户端 JAR。
 
-素材 JAR 应由使用者从自己的合法安装中选择，读取用途为本地创作预览。公开分发插件、初始骨架或 BB 工程前，应检查内嵌皮肤与贴图的来源，只保留已获相应分发许可的素材；GPL-3.0 仅覆盖本项目原创代码，不替第三方素材授权。完整资源使用说明见 [项目分发说明](../README.md#维护与分发)。
+素材 JAR 应由使用者从自己的合法安装中选择，读取用途为本地创作预览。公开分发插件、初始骨架或 BB 工程前，应检查内嵌皮肤与贴图的来源，只保留已获相应分发许可的素材；AGPL-3.0 仅覆盖本项目原创代码，不替第三方素材授权。完整资源使用说明见 [项目分发说明](../README.md#维护与分发)。
 
 ## 开发步骤
 

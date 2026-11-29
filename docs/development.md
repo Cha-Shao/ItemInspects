@@ -1,6 +1,6 @@
 # 模组二次开发
 
-作者：Cha_Shao。代码采用 GPL-3.0-only。开始前先阅读 [项目结构](../README.md) 和 [动画规范](animation-contract.md)。
+作者：Cha_Shao。代码采用 AGPL-3.0-only。开始前先阅读 [项目结构](../README.md) 和 [动画规范](animation-contract.md)。
 
 ## 环境
 
@@ -94,4 +94,4 @@ node --test tools/workbench.test.cjs
 
 修改 JSON 格式时同时检查 JS 导出器、Java 解析器与测试。发布前至少验证：R 连按重新抽取、默认／随机权重、资源包重载、左右撇子、粗细手臂、多物品、切换物品和攻击取消。
 
-分发修改版时保留 GPL 声明，按 GPL-3.0 提供相应源码。项目自身没有替你授权 Minecraft、Blockbench 或第三方资源素材；它们各自的许可证继续有效。
+分发修改版时保留 AGPL 声明，按 AGPL-3.0 提供相应源码。项目自身没有替你授权 Minecraft、Blockbench 或第三方资源素材；它们各自的许可证继续有效。

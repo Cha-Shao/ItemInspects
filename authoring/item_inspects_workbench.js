@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: AGPL-3.0-only
 // Copyright (c) 2026 Cha_Shao
 (function () {
   'use strict';
@@ -506,7 +506,7 @@
   Plugin.register('item_inspects_workbench', {
     title: 'Item Inspects Workbench', author: 'Cha_Shao', icon: 'pan_tool',
     description: '第一人称物品检视动画制作、独立皮肤、物品加载与动画导出', version: '1.0.0',
-    min_version: '5.2.0', variant: 'desktop', license: 'GPL-3.0-only',
+    min_version: '5.2.0', variant: 'desktop', license: 'AGPL-3.0-only',
     onload() {
       const animationList=Panels.animations?.vue;
       if(animationList){
@@ -522,7 +522,7 @@
       }
       rootDir = path.resolve(path.dirname(Plugins.registered.item_inspects_workbench.path), '..');
       core = (function(){const module = {exports:{}};
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: AGPL-3.0-only
 // Copyright (c) 2026 Cha_Shao
 'use strict';
 // Blockbench display_mode.js getOptimalFocalLength, for its native first-person camera.
