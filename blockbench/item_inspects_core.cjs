@@ -7,14 +7,17 @@ function nativeFocalLength(aspect) {
   return aspect > 1.7 ? 18 / aspect : aspect > 1 ? 16.57 - 3.57 * aspect : 13 * aspect;
 }
 function parseName(name) {
-  const match = /^([a-z0-9_.-]+):([a-z0-9_./-]+?)(?:\+([a-z0-9_.-]+):([a-z0-9_./-]+?))?(?:\.([a-z0-9_.-]+)\.random((?:\d+(?:\.\d+)?|\.\d+)))?$/.exec(name);
-  if(!match || [match[2],match[4]].filter(Boolean).some(p=>p.split('/').some(s=>!s||s==='.'||s==='..'||s==='_offhand_')))throw new Error('动画名不符合约定: '+name);
+  const match = /^([a-z0-9_.-]+):([a-z0-9_./~-]+)(?:\+([a-z0-9_.-]+):([a-z0-9_./~-]+))?(?:#([a-z0-9_.-]+))?(?:\?random=((?:\d+(?:\.\d+)?|\.\d+)))?$/.exec(name);
+  if(!match || [match[2],match[4]].filter(Boolean).some(p=>p.split('/').some(s=>!s||s==='.'||s==='..'||s==='_offhand_'||s==='_patterns_')))throw new Error('动画名不符合约定: '+name);
+  for(const value of [match[2],match[4]].filter(Boolean))if(value.includes('~') && (!/^[a-z0-9_./-]+~$/.test(value) || value.endsWith('/~')))throw new Error('通配符 ~ 只能放在物品路径末尾，前面须有物品名称前缀');
+  const resourcePath=value=>value.endsWith('~')?'_patterns_/'+value.slice(0,-1):value;
   const main=match[1]+':'+match[2],offhand=match[3]?match[3]+':'+match[4]:null;
   const weight=match[6]===undefined?null:Number(match[6]);
   if(weight!==null && (!Number.isFinite(weight)||weight<0))throw new Error('random 必须是有限非负数');
   const isDefault=weight===null||weight===0;
+  if(!isDefault && !match[5])throw new Error('随机动画请填写 #comment 注释');
   return {item:main+(offhand?'+'+offhand:''),main,offhand,namespace:match[1],path:match[2],variant:isDefault?null:match[5],weight:isDefault?null:weight,
-    file:match[1]+'/'+match[2]+(offhand?'/_offhand_/'+match[3]+'/'+match[4]:'')+(isDefault?'':'.'+match[5]+'.random'+weight)+'.json'};
+    file:match[1]+'/'+resourcePath(match[2])+(offhand?'/_offhand_/'+match[3]+'/'+resourcePath(match[4]):'')+(isDefault?'':'.'+match[5]+'.random'+weight)+'.json'};
 }
 function finite(value, location = '') {
   if ((typeof value !== 'number' && typeof value !== 'string') || String(value).trim() === '' || !Number.isFinite(Number(value)))
@@ -114,19 +117,22 @@ function exportMultiProject(model) {
   const groups=model.groups??[], byId=new Map(groups.map(g=>[g.uuid,g]));
   const roots=groups.filter(g=>g.name==='root');
   if(roots.length!==1 || groups.filter(g=>g.name==='hand').length!==1 || groups.filter(g=>g.name==='offhand').length!==1)throw new Error('需要唯一的 root、hand、offhand');
+  if(groups.filter(g=>g.name==='camera').length>1)throw new Error('camera 节点必须唯一');
   const root=roots[0], parents=new Map();
   function visit(nodes,parent){for(const n of nodes){const id=typeof n==='string'?n:n.uuid;parents.set(id,parent);if(typeof n!=='string')visit(n.children??[],id);}}
   visit(model.outliner??[],null);
-  const key=g=>g.name==='root'?'root':g.name==='hand'?'right_hand':g.name==='offhand'?'left_hand':'object_'+g.uuid;
+  const camera=groups.find(g=>g.name==='camera');
+  if(camera && parents.get(camera.uuid)!==root.uuid)throw new Error('camera 必须直接放在 root 下');
+  const key=g=>g.name==='root'?'root':g.name==='hand'?'right_hand':g.name==='offhand'?'left_hand':g.name==='camera'?'camera':'object_'+g.uuid;
   const groupKeys=new Map(groups.map(g=>[g.uuid,key(g)]));
   const objects=[];
   for(const g of groups){
-    if(!/^[a-z0-9_.-]+:[a-z0-9_./-]+$/.test(g.name))continue;
-    parseName(g.name);
+    if(g.name!=='current' && !/^[a-z0-9_.-]+:[a-z0-9_./-]+$/.test(g.name))continue;
+    if(g.name!=='current')parseName(g.name);
     const control=byId.get(parents.get(g.uuid));
-    if(!control || parents.get(control.uuid)!==root.uuid || ['hand','offhand'].includes(control.name))throw new Error('物品参照必须放在 root 下的物品控制组中');
+    if(!control || parents.get(control.uuid)!==root.uuid || ['hand','offhand','camera'].includes(control.name))throw new Error('物品参照必须放在 root 下的物品控制组中');
     const binding=g.item_inspects_binding;
-    if(!binding || binding.item!==g.name)throw new Error('物品 '+g.name+' 尚未成功加载，请等待加载或重新确认名称');
+    if(!binding || !binding.anchor || (g.name==='current'?!/^[a-z0-9_.-]+:[a-z0-9_./-]+$/.test(binding.item??''):binding.item!==g.name))throw new Error('物品 '+g.name+' 尚未成功加载，请先加载具体物品作为参照，再改名为 current');
     objects.push({bone:key(g),control:key(control),item:g.name,anchor:binding.anchor});
   }
   if(!objects.length)throw new Error('请添加至少一个物品');

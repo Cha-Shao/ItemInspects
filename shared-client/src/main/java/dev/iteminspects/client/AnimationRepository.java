@@ -49,9 +49,10 @@ public final class AnimationRepository {
         int slash=relative.indexOf('/');
         if(slash<1 || !relative.endsWith(".json"))throw new IllegalArgumentException("Expected namespace/item.comment.random50.json");
         String path=relative.substring(0,relative.length()-5);
-        String name=triggerFromPath(path);
-        var suffix=java.util.regex.Pattern.compile("^(.+?)\\.([a-z0-9_.-]+)\\.random((?:\\d+(?:\\.\\d+)?|\\.\\d+))$").matcher(name);
-        String item=suffix.matches()?suffix.group(1):name;
+        var suffix=java.util.regex.Pattern.compile("^(.+?)\\.([a-z0-9_.-]+)\\.random((?:\\d+(?:\\.\\d+)?|\\.\\d+))$").matcher(path);
+        boolean variant=suffix.matches();
+        String item=triggerFromPath(variant?suffix.group(1):path);
+        String name=item+(variant?"."+suffix.group(2)+".random"+suffix.group(3):"");
         json.addProperty("name",name);json.addProperty("item",item);
         var animation = InspectAnimation.parse(json);
         String identity=animation.item()+"#"+(animation.variant()==null?"":animation.variant());
@@ -60,13 +61,28 @@ public final class AnimationRepository {
     private static String triggerFromPath(String path) {
         int slash=path.indexOf('/');
         if(slash<1)throw new IllegalArgumentException("Missing item namespace");
-        String item=path.substring(0,slash)+":"+path.substring(slash+1);
-        int pair=item.indexOf("/_offhand_/");
-        if(pair>=0){String offhand=item.substring(pair+11);int separator=offhand.indexOf('/');if(separator<1)throw new IllegalArgumentException("Invalid offhand path");item=item.substring(0,pair)+"+"+offhand.substring(0,separator)+":"+offhand.substring(separator+1);}
-        return item;
+        int pair=path.indexOf("/_offhand_/");
+        if(pair>=0)return triggerFromPath(path.substring(0,pair))+"+"+triggerFromPath(path.substring(pair+11));
+        String value=path.substring(slash+1);
+        if(value.startsWith("_patterns_/"))value=value.substring(11)+"~";
+        return path.substring(0,slash)+":"+value;
     }
     public InspectAnimation choose(Minecraft minecraft, String id, String offhand) {
         if (!loaded) reload(minecraft);
-        var pool = pools.get(id+"+"+offhand);if(pool==null)pool=pools.get(id); return pool == null ? null : pool.choose(java.util.concurrent.ThreadLocalRandom.current().nextDouble());
+        var pool = pools.get(id+"+"+offhand);
+        if(pool==null)pool=pools.get(id);
+        if(pool==null)pool=pools.entrySet().stream().filter(e->e.getKey().contains("~") && matches(e.getKey(),id,offhand))
+            .sorted(Comparator.<Map.Entry<String,AnimationPool>>comparingInt(e->specificity(e.getKey())).reversed()
+                .thenComparing(e->!e.getKey().contains("+")).thenComparing(Map.Entry::getKey))
+            .map(Map.Entry::getValue).findFirst().orElse(null);
+        return pool == null ? null : pool.choose(java.util.concurrent.ThreadLocalRandom.current().nextDouble());
+    }
+    private static int specificity(String trigger){return trigger.replace("~", "").replace("+", "").length();}
+    private static boolean matches(String trigger,String main,String offhand) {
+        String[] parts=trigger.split("\\+",-1);
+        return matchesItem(parts[0],main) && (parts.length==1 || matchesItem(parts[1],offhand));
+    }
+    private static boolean matchesItem(String pattern,String item) {
+        return pattern.endsWith("~")?item.startsWith(pattern.substring(0,pattern.length()-1)):pattern.equals(item);
     }
 }

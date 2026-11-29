@@ -7,7 +7,8 @@ modId="item_inspects"
 version="${version}"
 displayName="Item Inspects"
 authors="Cha_Shao"
-description='''Per-item first-person inspect animations authored in Blockbench.'''
+description='''First-person item inspect animations authored in Blockbench. Press R to inspect your held item.
+使用 Blockbench 制作第一人称物品检视动画，按 R 检视手中物品。'''
 displayTest="IGNORE_ALL_VERSION"
 
 [[mixins]]

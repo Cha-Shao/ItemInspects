@@ -6,6 +6,9 @@ param(
 $ErrorActionPreference='Stop'
 if(-not $JdkHome){throw 'Set JAVA_HOME to JDK 25 or pass -JdkHome.'}
 $projectRoot=Split-Path -Parent $PSScriptRoot
+$versionMatch=[regex]::Match((Get-Content -LiteralPath (Join-Path $projectRoot 'build.gradle') -Raw), "(?m)^\s*version\s*=\s*'([^']+)'")
+if(-not $versionMatch.Success){throw 'Missing project version in build.gradle'}
+$modVersion=$versionMatch.Groups[1].Value
 $versionRoot=Join-Path (Join-Path $MinecraftRoot 'versions') $VersionFolder
 $versionFile=Join-Path $versionRoot ($VersionFolder+'.json')
 $clientJar=Join-Path $versionRoot ($VersionFolder+'.jar')
@@ -59,11 +62,13 @@ foreach($loader in @('fabric','neoforge')){
         }
     }
     Copy-Item -Path (Join-Path $projectRoot ($loader+'\src\main\resources\*')) -Destination $stage -Recurse
-    foreach($notice in @('LICENSE','NOTICE')){Copy-Item -LiteralPath (Join-Path $projectRoot $notice) -Destination $stage}
+    Copy-Item -LiteralPath (Join-Path $projectRoot 'LICENSE') -Destination $stage
+    $noticePath=Join-Path $projectRoot 'NOTICE'
+    if(Test-Path -LiteralPath $noticePath){Copy-Item -LiteralPath $noticePath -Destination $stage}
     $file=if($loader -eq 'fabric'){Join-Path $stage 'fabric.mod.json'}else{Join-Path $stage 'META-INF\neoforge.mods.toml'}
-    $text=(Get-Content -LiteralPath $file -Raw).Replace('${version}','0.1.0')
+    $text=(Get-Content -LiteralPath $file -Raw).Replace('${version}',$modVersion)
     Set-Content -LiteralPath $file -Value $text -Encoding utf8NoBOM
-    $artifact=Join-Path $output ('item-inspects-'+$loader+'-0.1.0.jar')
+    $artifact=Join-Path $output ('item-inspects-'+$loader+'-'+$modVersion+'.jar')
     & $jarTool --create --file $artifact -C $stage .
     if($LASTEXITCODE -ne 0){throw "Packaging failed: $loader"}
     Write-Output $artifact

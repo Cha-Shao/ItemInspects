@@ -32,8 +32,16 @@ BB 工程可能内嵌导入的贴图。分享工程或提交到公开仓库前�
 
 ```text
 root
-  hand
-  offhand
+  camera
+  hand_ik
+    hand
+    hand_locator
+  offhand_ik
+    offhand
+    offhand_locator
+  handIK
+  offhandIK
+  cameraIK
   item
     minecraft:apple
       _geometry
@@ -42,10 +50,12 @@ root
 | 对象 | 作用 | 制作动画时的操作 |
 | --- | --- | --- |
 | `root` | 整体父组 | 需要整体移动时制作位置／旋转关键帧 |
-| `hand` | 主手手臂 | 制作位置／旋转关键帧 |
-| `offhand` | 副手手臂 | 制作位置／旋转关键帧 |
-| `item`、`item_<any_name>` 等 | 物品的动作控制组 | **主要在这里制作物品关键帧** |
-| `minecraft:apple` | 显示什么物品的参照组 | 改完整 ID 并确认名称，会尝试重新加载贴图，**勿使用此节点制作动画** |
+| `camera` | 镜头晃动 | 制作位置／旋转关键帧，支持与物品相同的平滑插值 |
+| `hand_ik` / `offhand_ik` | 手部 IK 父组 | 由对应 IK 空目标驱动 |
+| `hand` | 主手手臂 | 在 IK 父组下独立制作手腕旋转 |
+| `offhand` | 副手手臂 | 在 IK 父组下独立制作手腕旋转 |
+| `item`、`item_<any_name>` 等 | 物品的动作控制组 | 支持位置／旋转关键帧 |
+| `minecraft:apple` | 显示什么物品的参照组 | 支持位置／旋转关键帧；改完整 ID 并确认名称，会尝试重新加载贴图 |
 | `_geometry` | 插件管理的预览网格 | 通常不用修改 |
 
 `hand` / `offhand` 表示主副手，与玩家左右撇子设置无关。游戏使用玩家自己的粗臂／细臂模型和皮肤；模板手臂只是预览，动画不提供手臂几何。
@@ -54,23 +64,34 @@ root
 
 **同一 BB 文件的所有动画共享这些模型绑定。** 如果把苹果参照改成剑，该工程里的其他动画也会用剑。为不同物品制作独立动作时，建议分开保存 BB 文件。
 
+需要显示实际主手物品时，先加载具体参照，再把内部的 `minecraft:apple` 等参照组改名为 **`current`**。BB 模型和贴图保持不变，游戏使用实际主手物品渲染。父级 `item` 保持原名；父级和内部参照组都可以制作位置／旋转动画，游戏会叠加两层变换。多个参照组都可以叫 `current`，适合通配动画和多物品抛接。重新加载物品或切换持物基准会重新应用静态显示基准，制作关键帧前应先完成参照设置。
+
 ## 4. 新建动画
 
 点击“新建动画”，填写：
 
 - **触发物品**：例如 `minecraft:apple`，表示拿苹果时允许播放。它与参照组决定的显示物品是两回事。
+- 末尾 `~` 可匹配物品前缀，例如 `minecraft:music_disc~`；命名空间必须精确，通配只用于触发物品，参照组使用具体 ID 或 current。精确条件优先，完整规则见 [动画规范](animation-contract.md#物品前缀通配)。
 - **注释（用于区分随机动画）**：例如 `multi`；random 大于 0 时填写。
 - **random**：`0` 是默认动画；`50` 表示加入权重为 50 的随机变体。
 
-默认名称为 `minecraft:apple`，随机名称为 `minecraft:apple.multi.random50`。也可以在动画列表手动改名。双手匹配示例及概率规则见 [文件规范](animation-contract.md)。
+默认名称为 `minecraft:apple`，随机动画采用 `物品ID#注释?random=权重`，例如 `minecraft:apple#multi?random=50`。也可以在动画列表手动改名。双手匹配示例及概率规则见 [文件规范](animation-contract.md)。
 
 时长在 BB 时间线中调整。使用位置、旋转关键帧，可选线性、阶梯、Catmull-Rom 或 Bezier 插值。暂不支持缩放关键帧和表达式；如果导出报错，提示会给出动画名、对象路径、通道、时间和字段。
 
 已有的原生 BB IK 可以预览并导出，插件导出时以 60 FPS 烘焙为旋转关键帧，不修改工程内原始 IK。工作台不提供额外的“添加 IK”按钮。
 
+新模板已绑定 `handIK → hand_ik → hand_locator`、`offhandIK → offhand_ik → offhand_locator`，以及 `cameraIK → camera → camera_locator`。给空目标添加位置关键帧驱动 IK，在 `hand` / `offhand` 上添加旋转关键帧调整手腕。手部定位器与手臂组同属 IK 父组，不能把定位器放回 `hand` / `offhand` 内，否则 IK 链可能再次覆盖手腕旋转。摄像机仍是直接驱动 `camera` 的 IK，未拆分旋转层。
+
+此模板修改只用于新建工程，不自动改变已有工程。现有 mod 已支持新增父组及内部参照组的变换，无需更新 mod；修改动画后重新导出资源包，并在游戏内重载资源。
+
 ## 5. 检查第一人称效果
 
-点击“第一人称预览”；“自由视角”恢复可旋转观察的视角。
+点击“第一人称预览”；“自由视角”恢复可旋转观察的视角，当前视角按钮显示激活样式。“跟随摄像机”控制第一人称预览是否跟随 `camera` 动画，关闭后使用固定基准镜头。跟随开启时，十字保留原瞄准方向，随镜头旋转反向偏移；游戏内准星也采用同样的规则，不再始终固定在画面中心。
+
+在 `camera` 节点制作镜头晃动：位置单位与模型一致（16 单位为游戏 1 格），旋转单位为度。第一人称预览会跟随这些关键帧，游戏内同时影响世界画面与手持物品视角，不改变玩家实际位置和瞄准方向。镜头动画独立于 `root` 的动作；不要把物品放到 `camera` 下。未制作镜头关键帧时没有额外晃动。旧工程重新加载插件或打开后会自动补上此节点，不改原有关键帧。
+
+镜头结束时也需要自行回到零位，模组不添加结束平滑或修改 FOV。
 
 请在结尾自己把物品和手臂带回起始姿势。模组播放到动画时长就结束，不额外添加平滑归位。观察起点、终点和循环按 R 时的接续效果。
 
@@ -86,7 +107,7 @@ root
 
 ```text
 minecraft:apple                → minecraft/apple.json
-minecraft:apple.multi.random50 → minecraft/apple.multi.random50.json
+minecraft:apple#multi?random=50 → minecraft/apple.multi.random50.json
 ```
 
 想让动画随模组一起发布，就选择项目的 `authoring/resourcepack`。模组构建仍固定从这里取动画；选择其他资源包不会改变模组构建来源。

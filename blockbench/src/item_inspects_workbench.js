@@ -6,7 +6,7 @@
   const actions = [];
   let animationLabelState;
   const starterRig = /*__STARTER_RIG__*/ null;
-  const state = {fp: false, hands: true, fov: 70, nativeCamera: true, side: 'right', item: 'minecraft:apple', status: 'BB 原生第一人称基准', busy: false};
+  const state = {fp: false, followCamera: true, hands: true, fov: 70, nativeCamera: true, side: 'right', item: 'minecraft:apple', status: 'BB 原生第一人称基准', busy: false};
   const savedHandVisibility = new Map();
   let zipCache = null, zipPath = null, vanillaZip = null;
   const path = require('path');
@@ -83,11 +83,12 @@
     requireProject();
     if (state.fp) {setCamera(); return;}
     const p = mainView();
-    previewState = {view: p, orthographic: p.isOrtho, position: p.camera.position.clone(),
+    previewState = {view: p, orthographic: p.isOrtho, position: p.camera.position.clone(), up: p.camera.up.clone(),
       target: p.controls.target.clone(), fov: p.camPers.fov, near: p.camPers.near, perspectiveZoom: p.camPers.zoom,
       ratio: p.aspect_ratio, enabled: p.controls.enabled, grid: three_grid.visible,
       ground: Canvas.ground_plane.visible};
     state.fp = true;
+    refreshPreviewButtons();
     setCamera();
     three_grid.visible = false;
     Canvas.ground_plane.visible = false;
@@ -95,6 +96,7 @@
     overlay.className = 'item-inspects-crosshair';
     overlay.style.cssText = 'position:absolute;left:50%;top:50%;width:13px;height:13px;transform:translate(-50%,-50%);pointer-events:none;z-index:5;background:linear-gradient(#b8c0c8,#b8c0c8) center/1px 13px no-repeat,linear-gradient(#b8c0c8,#b8c0c8) center/13px 1px no-repeat;opacity:.7';
     p.node.append(overlay);
+    updateCameraPose();
     state.status = 'Minecraft 手持物品镜头 · FOV 70° · 16:9';
   }
   function setCamera() {
@@ -107,19 +109,49 @@
     p.camPers.zoom = 1;
     state.nativeCamera = true;
     p.camPers.fov = 70;state.fov = 70;
-    p.camera.position.set(0, 24, 32.4);
-    p.controls.target.set(0, 24, 0);
+    updateCameraPose();
     p.controls.enabled = false;
     p.camPers.updateProjectionMatrix();
     p.controls.update();
     showHands();
+  }
+  function updateCameraPose() {
+    if(!state.fp || !previewState)return;
+    const p=previewState.view;
+    const node=state.followCamera ? Group.all.find(g=>g.name==='camera') : null;
+    const base=new THREE.Quaternion().setFromEuler(new THREE.Euler(...(node?.rotation??[0,0,0]).map(v=>THREE.MathUtils.degToRad(v)),'ZYX'));
+    const rotation=node?.mesh ? node.mesh.quaternion.clone().multiply(base.invert()) : new THREE.Quaternion();
+    const offset=node?.mesh ? node.mesh.position.clone().sub(new THREE.Vector3(...node.origin)).add(node.parent instanceof Group?new THREE.Vector3(...node.parent.origin):new THREE.Vector3()) : new THREE.Vector3();
+    p.camera.position.set(0,24,32.4).add(offset);
+    p.controls.target.copy(p.camera.position).add(new THREE.Vector3(0,0,-32.4).applyQuaternion(rotation));
+    p.camera.up.copy(new THREE.Vector3(0,1,0).applyQuaternion(rotation));
+    p.controls.update();
+    if(overlay){
+      // Keep the original aim direction in world space; the animated camera sees it move inversely.
+      p.camera.updateMatrixWorld();
+      const direction=new THREE.Vector3(0,0,-1).applyQuaternion(p.camera.quaternion.clone().invert());
+      const point=direction.clone().applyMatrix4(p.camera.projectionMatrix);
+      overlay.style.display=direction.z<-.0001?'':'none';
+      overlay.style.left=((point.x+1)*50)+'%';
+      overlay.style.top=((1-point.y)*50)+'%';
+    }
+  }
+  function refreshPreviewButtons() {
+    const buttons=workbenchForm?.node.querySelectorAll('[data-preview-mode]') || [];
+    for(const button of buttons){
+      const selected=(button.dataset.previewMode==='first')===state.fp;
+      button.classList.toggle('active',selected);
+      button.setAttribute('aria-pressed',String(selected));
+      button.style.background=selected?'var(--color-accent)':'';
+      button.style.color=selected?'var(--color-accent_text)':'';
+    }
   }
   function exitPreview() {
     overlay?.remove(); overlay = null;
     if (previewState) {
       const s = previewState, p = s.view;
       p.setProjectionMode(s.orthographic);
-      p.camera.position.copy(s.position); p.controls.target.copy(s.target);
+      p.camera.position.copy(s.position); p.camera.up.copy(s.up); p.controls.target.copy(s.target);
       p.camPers.fov = s.fov; p.camPers.near = s.near;
       p.camPers.zoom = s.perspectiveZoom;
       p.aspect_ratio = s.ratio; p.controls.enabled = s.enabled;
@@ -127,6 +159,7 @@
       three_grid.visible = s.grid; Canvas.ground_plane.visible = s.ground;
     }
     previewState = null; state.fp = false; restoreHands();
+    refreshPreviewButtons();
   }
   async function getZip() {
     const jar = config.jar;
@@ -212,9 +245,13 @@
       if (state.fp) setCamera();
     } finally {state.busy = false;}
   }
-  function references() {return Group.all.filter(g=>g.children.some(m=>m instanceof TextureMesh) && (g.item_inspects_binding?.item || g.name.includes(':') || g.name==='reference_pose'));}
+  function references() {return Group.all.filter(g=>g.children.some(m=>m instanceof TextureMesh) && (g.item_inspects_binding?.item || g.name==='current' || g.name.includes(':') || g.name==='reference_pose'));}
   function migrateProject() {
     requireProject();
+    if(!Group.all.some(g=>g.name==='camera')){
+      const root=Group.all.find(g=>g.name==='root');
+      if(root){Undo.initEdit({outliner:true});new Group({name:'camera',origin:[0,24,32.4]}).addTo(root).init();Undo.finishEdit('Add inspect camera control');}
+    }
     const changes=Group.all.filter(g=>['right_hand','left_hand'].includes(g.name));
     const old=references().filter(g=>g.name==='reference_pose');
     const geometry=references().flatMap(g=>g.children.filter(m=>m instanceof TextureMesh && m.name==='item_reference'));
@@ -237,6 +274,7 @@
     if(!active() || Undo.current_save)return;
     const project=Project;
     for(const ref of references()){
+      if(ref.name==='current')continue;
       if(ref.name===ref.item_inspects_binding?.item || ref._inspectPending===ref.name)continue;
       const id=ref.name;ref._inspectPending=id;
       loadQueue=loadQueue.then(async()=>{
@@ -302,14 +340,14 @@
   function newAnimation() {
     requireProject();
     new Dialog('item_inspects_animation', {title: '新建动画', form: {
-      item: {description: '决定手持什么物品时允许播放此动画，与动画中显示的物品独立。只写 minecraft:apple 表示主手为苹果、副手不限；写 minecraft:diamond_sword+minecraft:apple 表示主手钻石剑且副手苹果；+minecraft:air 要求副手为空。优先匹配双手组合，没有对应组合动画池时回退到仅主手条件；主副手不受左右撇子设置影响。', label: '触发物品', type: 'text', value: state.item},
+      item: {description: '决定手持什么物品时允许播放此动画，与动画中显示的物品独立。末尾 ~ 表示前缀通配，例如 minecraft:music_disc~ 匹配所有以 music_disc 开头的物品；命名空间必须精确。精确物品条件优先于通配，多个通配按固定字符更多者优先。只写 minecraft:apple 表示主手为苹果、副手不限；写 minecraft:diamond_sword+minecraft:apple 表示主手钻石剑且副手苹果；+minecraft:air 要求副手为空。优先匹配双手组合，没有对应组合动画池时回退到仅主手条件；主副手不受左右撇子设置影响。', label: '触发物品', type: 'text', value: state.item},
       variant: {label: '注释（用于区分随机动画）', description: '用于区分同一触发条件下的随机动画，例如 spin、toss；同一条件下不可重复。使用小写字母、数字、点、横线或下划线。random 大于 0 时必填；random 为 0 时创建默认动画，此字段不参与命名。', type: 'text', value: ''},
       random: {description: '0 表示默认动画；大于 0 表示随机动画。同一触发条件下，所有随机动画的 random 总和小于 100 时，剩余概率分配给 default；总和达到 100 时 default 概率为 0；超过 100 时禁用 default，其余随机动画按各自 random 占总数的比例分配概率。', label: 'random 数值', type: 'number', value: 0, min: 0, step: 0.1},
     }, onConfirm(values) {
       try {
         if (!Number.isFinite(values.random) || values.random < 0) throw new Error('random 必须是有限非负数');
         if (values.random > 0 && !values.variant) throw new Error('随机动画请填写注释，以区分其他动画');
-        const name = values.item + (values.random > 0 ? `.${values.variant}.random${values.random}` : '');
+        const name = values.item + (values.random > 0 ? `#${values.variant}?random=${values.random}` : '');
         const parsed = core.parseName(name);
         if (Animation.all.some(a => {const p = core.parseName(a.name); return p.item === parsed.item && p.variant === parsed.variant;})) throw new Error('该物品的默认动画/变体已存在');
         Undo.initEdit({animations: []});
@@ -323,7 +361,7 @@
     const selected = Animation.selected;
     if (!selected) throw new Error('请先选择一个动画');
     const old = core.parseName(selected.name);
-    const name = state.item + (old.variant === null ? '' : `.${old.variant}.random${old.weight}`);
+    const name = state.item + (old.variant === null ? '' : `#${old.variant}?random=${old.weight}`);
     const identity = core.parseName(name);
     if (Animation.all.some(a => a !== selected && (() => {const p = core.parseName(a.name); return p.item === identity.item && p.variant === identity.variant;})())) throw new Error('绑定后会出现重复的默认动画或变体');
     Undo.initEdit({animations: [selected]}); selected.name = name;
@@ -349,8 +387,10 @@
     core.validateNumericKeyframes(model);
     const savedTime=Timeline.time, selected=Animation.selected;
     const playing=new Map(Animation.all.map(a=>[a,a.playing]));
+    let location='IK 烘焙';
     try {
       for(const data of model.animations??[]) {
+        location='动画：'+data.name+'\n阶段：IK 烘焙';
         const animation=Animation.all.find(a=>a.uuid===data.uuid);
         const controls=NullObject.all.filter(n=>n.ik_target && animation?.animators[n.uuid]?.keyframes.length);
         if(!controls.length)continue;
@@ -383,12 +423,15 @@
           }
         }
         for(const [group,keys] of sampled){
+          location='动画：'+data.name+'\n对象：'+group.name+'\n阶段：写入 IK 旋转关键帧';
           const track=data.animators[group.uuid]??={name:group.name,type:'bone',keyframes:[]};
-          track.keyframes=track.keyframes.filter(k=>k.channel!=='rotation').concat(keys);
+          track.keyframes=(track.keyframes??[]).filter(k=>k.channel!=='rotation').concat(keys);
         }
       }
       for(const data of model.animations??[])for(const element of model.elements??[])if(['null_object','locator'].includes(element.type))delete data.animators?.[element.uuid];
       return model;
+    } catch(error) {
+      throw new Error(location+'\n'+(error.message||String(error)));
     } finally {
       selected?.select();Timeline.time=savedTime;Animator.resetLastValues();
       for(const [animation,value] of playing)animation.playing=value;
@@ -434,8 +477,16 @@
     const created=new Map();
     for(const data of starterRig.groups){
       const group=new Group(structuredClone(data));
-      if(data.name!=='root')group.addTo(created.get('root'));
+      if(data.name!=='root')group.addTo(created.get(data.parent || 'root'));
       group.init();created.set(data.name,group);
+    }
+    for(const entry of starterRig.locators || []){
+      const locator=new Locator({name:entry.name,position:[...entry.position]}).addTo(created.get(entry.parent)).init();
+      created.set(entry.name,locator);
+    }
+    for(const entry of starterRig.targets || []){
+      new NullObject({name:entry.name,position:[...entry.position],
+        ik_source:created.get(entry.source)?.uuid,ik_target:created.get(entry.target)?.uuid}).addTo(created.get('root')).init();
     }
     for(const entry of starterRig.cubes){
       const data=structuredClone(entry.data);
@@ -454,7 +505,7 @@
   function safe(fn) {return (...args) => {try {const result = fn(...args); if (result?.catch) result.catch(report); return result;} catch (e) {report(e);}};}
   Plugin.register('item_inspects_workbench', {
     title: 'Item Inspects Workbench', author: 'Cha_Shao', icon: 'pan_tool',
-    description: '第一人称物品检视动画制作、独立皮肤、物品加载与动画导出', version: '0.5.9',
+    description: '第一人称物品检视动画制作、独立皮肤、物品加载与动画导出', version: '1.0.0',
     min_version: '5.2.0', variant: 'desktop', license: 'GPL-3.0-only',
     onload() {
       const animationList=Panels.animations?.vue;
@@ -484,17 +535,41 @@
         uv_rotation: true, locators: true, null_objects: true, codec: Codecs.project, model_identifier: false, new: safe(createModel)});
       const button = (label, description, fn) => ({type: 'buttons', label: '', buttons: [label], description, click: safe(fn)});
       workbenchForm = new InputForm({
-        first: button('第一人称预览', '固定为 Minecraft 手持物品镜头：垂直 FOV 70°、16:9；锁定相机以便制作动画。', firstPerson),
-        orbit: button('自由视角', '退出第一人称预览并恢复原来的相机，方便检查模型和关键帧。', exitPreview),
+        create: button('新建动画', '创建触发动画；主副手组合用 + 分隔，random=0 为默认。物品参照的 ID 独立决定实际显示模型。', newAnimation),
+        view: {type:'buttons',label:'预览视角',buttons:['第一人称预览','自由视角'],click:safe(index=>index===0?firstPerson():exitPreview())},
+        follow_camera: {type:'checkbox',label:'跟随摄像机',value:state.followCamera,description:'第一人称预览跟随 camera 动画；关闭后使用固定基准镜头。'},
         side: {type: 'select', label: '持物基准', description: '重新应用左手或右手的物品基准，会修改物品参照的静态变换；可撤销。', options: {right:'第一人称右手',left:'第一人称左手'}, value:state.side},
-        add: button('添加新物品','在 root 下创建独立 item_<序号> 控制组，默认参照 minecraft:apple。确认参照组的新物品 ID 名称后自动加载；动作请制作在其父物品组上。',addItem),
+        add: button('添加新物品','在 root 下创建独立 item_<序号> 控制组，默认参照 minecraft:apple。确认参照组的新物品 ID 名称后自动加载；父物品组和内部参照组都支持位置、旋转动画。',addItem),
         jar: button('选择素材 JAR', '选择包含 assets 的 Minecraft 或模组 JAR，供参照模型和贴图读取。', chooseJar),
         skin: button('替换预览皮肤', '选择 64×64 皮肤 PNG，只改变 BB 预览；游戏会使用当前玩家的皮肤。', chooseSkin),
-        create: button('新建动画', '创建触发动画；主副手组合用 + 分隔，random=0 为默认。物品参照的 ID 独立决定实际显示模型。', newAnimation),
         pack: button('导出到资源包', '每次选择包含 pack.mcmeta 的资源包根文件夹，导出到其中的 assets/item_inspects/inspects。取消选择不会写入文件；上次位置仅用作下次选择的起始目录。JAR 构建仍从项目 authoring/resourcepack 读取。', exportAnimations)
       });
+      for(const [title,keys] of [
+        ['预览',['view','follow_camera']],
+        ['编辑',['side','add']],
+        ['参考',['jar','skin']],
+        ['导出',['pack']]
+      ]){
+        const section=document.createElement('section');
+        section.className='item-inspects-section';
+        section.setAttribute('aria-label',title);
+        section.style.cssText='margin-top:12px;padding-top:8px;border-top:1px solid var(--color-border)';
+        const heading=document.createElement('h3');
+        heading.textContent=title;
+        heading.style.cssText='margin:0 0 8px;font-size:13px;font-weight:600';
+        section.append(heading);
+        for(const key of keys)section.append(workbenchForm.form_data[key].bar);
+        workbenchForm.node.append(section);
+      }
       refreshSourceLabels();
+      const viewButtons=workbenchForm.node.querySelectorAll('button');
+      for(const button of viewButtons){
+        if(button.textContent.trim()==='第一人称预览')button.dataset.previewMode='first';
+        if(button.textContent.trim()==='自由视角')button.dataset.previewMode='orbit';
+      }
+      refreshPreviewButtons();
       workbenchForm.on('input', safe(({result,changed_keys}) => {
+        if(changed_keys.includes('follow_camera')){state.followCamera=result.follow_camera;updateCameraPose();}
         if(changed_keys.includes('side')){for(const ref of references())applyDisplayPose(result.side,true,ref);}
       }));
       panel = new Panel('item_inspects_workbench', {name:'Item Inspects',icon:'pan_tool',condition:active,default_position:{slot:'right_bar'},component:{template:'<div class="item_inspects_form_host" style="padding:10px"></div>',mounted(){this.$el.append(workbenchForm.node);}}});
@@ -502,7 +577,7 @@
         const action = new Action('item_inspects_' + id, {name, icon: 'pan_tool', click: safe(fn)});
         actions.push(action); MenuBar.addAction(action, 'tools');
       }
-      onFrame = () => {if (active() && state.fp) showHands();};
+      onFrame = () => {if (active() && state.fp) {updateCameraPose();showHands();}};
       onProject = () => {exitPreview(); if (active()) {state.side = Project.item_inspects_preview?.side || 'right';state.nativeCamera = true;setTimeout(()=>{if(active())migrateProject();},0);try {state.item = core.parseName(Animation.all[0]?.name || 'minecraft:apple').item;} catch (_) {}}};
       onFinishedEdit=()=>{if(active())setTimeout(scanReferences,0);};
       onParsed=()=>{const project=Project;setTimeout(()=>{if(Project===project && active())migrateProject();},0);};

@@ -19,7 +19,7 @@ public record InspectAnimation(String name, String item, String variant, Double 
                            double inflate, Map<String, Face> faces) {}
     private static final Set<String> BONES = Set.of("root", "right_hand", "left_hand", "item");
     private static final java.util.regex.Pattern NAME = java.util.regex.Pattern.compile(
-        "^([a-z0-9_.-]+):([a-z0-9_./-]+?)(?:\\+([a-z0-9_.-]+):([a-z0-9_./-]+?))?(?:\\.([a-z0-9_.-]+)\\.random((?:\\d+(?:\\.\\d+)?|\\.\\d+)))?$");
+        "^([a-z0-9_.-]+):([a-z0-9_./~-]+?)(?:\\+([a-z0-9_.-]+):([a-z0-9_./~-]+?))?(?:\\.([a-z0-9_.-]+)\\.random((?:\\d+(?:\\.\\d+)?|\\.\\d+)))?$");
 
     public static InspectAnimation parse(JsonObject json) {
         int format=json.get("format").getAsInt();
@@ -29,6 +29,10 @@ public record InspectAnimation(String name, String item, String variant, Double 
         if (!match.matches()) throw new IllegalArgumentException("Invalid animation name: " + name);
         for (String segment : match.group(2).split("/", -1))
             if (segment.isEmpty() || segment.equals(".") || segment.equals("..")) throw new IllegalArgumentException("Invalid item path");
+        for(String value:new String[]{match.group(2),match.group(4)})if(value!=null) {
+            if(value.contains("~") && (!value.matches("[a-z0-9_./-]+~") || value.endsWith("/~")))throw new IllegalArgumentException("Wildcard must follow an item prefix at the end");
+            for(String segment:value.split("/",-1))if(segment.isEmpty()||segment.equals(".")||segment.equals("..")||segment.equals("_patterns_")||segment.equals("_offhand_"))throw new IllegalArgumentException("Invalid or reserved trigger path");
+        }
         String item = match.group(1) + ":" + match.group(2);
         if(match.group(3)!=null)item+="+"+match.group(3)+":"+match.group(4);
         String variant = match.group(5);
@@ -67,7 +71,7 @@ public record InspectAnimation(String name, String item, String variant, Double 
             }
             for(var value:json.getAsJsonArray("objects")) {
                 var o=value.getAsJsonObject();String bone=o.get("bone").getAsString(),id=o.get("item").getAsString();
-                if(!rest.containsKey(bone)||!id.matches("[a-z0-9_.-]+:[a-z0-9_./-]+"))throw new IllegalArgumentException("Invalid item binding");
+                if(!rest.containsKey(bone)||!(id.equals("current")||id.matches("[a-z0-9_.-]+:[a-z0-9_./-]+")))throw new IllegalArgumentException("Invalid item binding");
                 var anchor=o.getAsJsonObject("anchor");
                 objects.add(new ItemObject(bone,id,new Rest(vector(anchor.getAsJsonArray("origin")),vector(anchor.getAsJsonArray("rotation")))));
             }

@@ -6,14 +6,16 @@
 
 | 游戏环境 | 使用的文件 | 当前构建目标 |
 | --- | --- | --- |
-| Fabric | `item-inspects-fabric-0.1.0.jar` | Fabric Loader 0.20.1 |
-| NeoForge | `item-inspects-neoforge-0.1.0.jar` | NeoForge 26.3.0.118 |
+| Fabric | `item-inspects-fabric-1.0.0+26.3.jar` | Fabric Loader 0.20.1 |
+| NeoForge | `item-inspects-neoforge-1.0.0+26.3.jar` | NeoForge 26.3.0.118 |
 
 把与你的加载器匹配的一份 JAR 放入游戏实例的 `mods` 文件夹，然后重启游戏。不要同时安装两个版本。这是客户端模组；Fabric 版当前不依赖 Fabric API。自行构建的文件位于项目 `build/libs`；Gradle 构建产物位于各加载器的 `build/libs`。
 
+模组支持简体中文和英语，按键名称随游戏语言切换；英文分类名为 Item Inspects，中文为“物品检视”。英文使用说明见 [English README](../README.en.md)。
+
 ## 播放动画
 
-拿着有对应动画的物品，切到第一人称，按 **R**。可在“选项 → 控制 → 按键绑定 → Item Inspects → 检视手中物品”中更改检视键；修改会随原版设置保存。
+拿着有对应动画的物品，切到第一人称，按 **R**。可在“选项 → 控制 → 按键绑定 → 物品检视 → 检视手中物品”中更改检视键；修改会随原版设置保存。
 
 每次按 R 都重新抽取动画，并从第 0 秒播放。攻击、使用物品、切换物品、打开界面、离开第一人称或退出世界会停止检视。没有动画时不弹提示。
 

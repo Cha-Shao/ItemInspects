@@ -56,8 +56,8 @@
 本地构建产物：
 
 ```text
-build/libs/item-inspects-fabric-0.1.0.jar
-build/libs/item-inspects-neoforge-0.1.0.jar
+build/libs/item-inspects-fabric-0.2.0+26.3.jar
+build/libs/item-inspects-neoforge-0.2.0+26.3.jar
 ```
 
 `test-local.ps1` 使用上一次本地构建记录，因此先构建再测试。它检查解析、随机分配、重播、插值、结束边界和多物品父子变换，不代替游戏启动测试。

@@ -10,6 +10,13 @@ import org.joml.Matrix4f;
 /** Same parent-relative origins and ZYX Euler addition as Blockbench BoneAnimator. */
 public final class RigTransforms {
     private RigTransforms() {}
+    /** Camera keys are local offsets, independent of the animated item root. */
+    public static Matrix4f cameraDelta(InspectAnimation animation,Function<String,Pose> samples) {
+        Rest rest=animation.rest().get("camera");
+        if(rest==null)return new Matrix4f();
+        return local(rest,rest.origin(),pose(samples,"camera"))
+            .mul(local(rest,rest.origin(),new Pose(Vec3.ZERO,Vec3.ZERO)).invert());
+    }
     public static Matrix4f world(InspectAnimation animation,String bone,Function<String,Pose> samples) {
         {
             java.util.ArrayDeque<String> chain=new java.util.ArrayDeque<>();String node=bone;

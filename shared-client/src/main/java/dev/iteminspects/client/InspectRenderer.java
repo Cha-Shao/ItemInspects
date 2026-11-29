@@ -26,22 +26,30 @@ public final class InspectRenderer {
         Vec3 eye=animation.camera();
         Matrix4f toGame=new Matrix4f().scaling(mirror?-1f/16:1f/16,1f/16,1f/16)
             .translate(-(float)eye.x(),-(float)eye.y(),-(float)eye.z());
+        Matrix4f basis=new Matrix4f().scaling(mirror?-1f/16:1f/16,1f/16,1f/16);
+        Matrix4f view=new Matrix4f(basis).mul(RigTransforms.cameraDelta(animation,name->InspectClient.sample(name,now)).invert())
+            .mul(new Matrix4f(basis).invert());
         {
             var minecraft=net.minecraft.client.Minecraft.getInstance();
             for(var object:animation.objects()) {
-                var id=net.minecraft.resources.Identifier.tryParse(object.item());
-                if(id==null || !net.minecraft.core.registries.BuiltInRegistries.ITEM.containsKey(id))continue;
-                var item=net.minecraft.core.registries.BuiltInRegistries.ITEM.getValue(id);
-                var stack=new net.minecraft.world.item.ItemStack(item);
-                if(hands.mainHandItem.getItem()==item)stack=hands.mainHandItem;
-                else if(hands.offHandItem.getItem()==item)stack=hands.offHandItem;
+                net.minecraft.world.item.ItemStack stack;
+                if(object.item().equals("current"))stack=hands.mainHandItem;
+                else {
+                    var id=net.minecraft.resources.Identifier.tryParse(object.item());
+                    if(id==null || !net.minecraft.core.registries.BuiltInRegistries.ITEM.containsKey(id))continue;
+                    var item=net.minecraft.core.registries.BuiltInRegistries.ITEM.getValue(id);
+                    stack=new net.minecraft.world.item.ItemStack(item);
+                    if(hands.mainHandItem.getItem()==item)stack=hands.mainHandItem;
+                    else if(hands.offHandItem.getItem()==item)stack=hands.offHandItem;
+                }
+                if(stack.isEmpty())continue;
                 var renderState=new net.minecraft.client.renderer.item.ItemStackRenderState();
                 var context=actualLeft?net.minecraft.world.item.ItemDisplayContext.FIRST_PERSON_LEFT_HAND:net.minecraft.world.item.ItemDisplayContext.FIRST_PERSON_RIGHT_HAND;
                 minecraft.getItemModelResolver().updateForLiving(renderState,stack,context,minecraft.player);
                 Rest anchor=object.anchor();
                 Matrix4f baseline=new Matrix4f().translation((float)anchor.origin().x(),(float)anchor.origin().y(),(float)anchor.origin().z())
                     .rotateZYX(rad(anchor.rotation().z()),rad(anchor.rotation().y()),rad(anchor.rotation().x()));
-                Matrix4f delta=new Matrix4f(toGame).mul(world(animation,object.bone(),now,true)).mul(baseline.invert()).mul(new Matrix4f(toGame).invert());
+                Matrix4f delta=new Matrix4f(view).mul(toGame).mul(world(animation,object.bone(),now,true)).mul(baseline.invert()).mul(new Matrix4f(toGame).invert());
                 poses.pushPose();poses.mulPose(delta);poses.translate(actualLeft?-.56f:.56f,-.52f,-.72f);
                 if(stack.has(DataComponents.MAP_ID))((MapRendererAccessor)renderer).itemInspects$map(poses,collector,avatar.lightCoords,stack,true,hands);
                 else renderState.submit(poses,collector,avatar.lightCoords,OverlayTexture.NO_OVERLAY,0);
@@ -60,7 +68,7 @@ public final class InspectRenderer {
             var initial=arm.getInitialPose();
             // Native hands use model units (1/16), +Y down and +Z forward.
             // Align their center to the BB reference without using its cube geometry.
-            Matrix4f transform=new Matrix4f(toGame).mul(world(animation,bone,now,true))
+            Matrix4f transform=new Matrix4f(view).mul(toGame).mul(world(animation,bone,now,true))
                 .translate((actualRight?1f:-1f)*(slim?.5f:1f),2,0)
                 .scale(16,-16,-16);
             Matrix4f nativePart=new Matrix4f().translation(initial.x()/16,initial.y()/16,initial.z()/16)
