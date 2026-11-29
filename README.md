@@ -1,5 +1,8 @@
 # Item Inspects
 
+![iron_hoe animation](./docs/showcase1.gif)
+![apple animation](./docs/showcase2.gif)
+
 [简体中文](README.md) | [English](README.en.md) · 1.0.0
 
 为 Minecraft Java 26.3 制作的客户端物品检视模组，提供 Fabric 和 NeoForge 两个版本。使用配套 Blockbench 插件制作第一人称动画，按 **R** 播放；再次按 R 会重新抽取动画并从头播放。

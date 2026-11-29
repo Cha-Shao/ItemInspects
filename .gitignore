@@ -12,7 +12,6 @@ build/
 # Local game files and generated output
 /logs/
 *.log
-*.jar
 !gradle/wrapper/gradle-wrapper.jar
 /outputs/
 .DS_Store

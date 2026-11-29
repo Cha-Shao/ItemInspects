@@ -1,5 +1,8 @@
 # Item Inspects
 
+![iron_hoe animation](./docs/showcase1.gif)
+![apple animation](./docs/showcase2.gif)
+
 [简体中文](README.md) | [English](README.en.md) · 1.0.0
 
 A client-side item inspection mod for Minecraft Java 26.3, available for Fabric and NeoForge. Create first-person animations with the companion Blockbench plugin, then press **R** to inspect your held item. Pressing R again selects an animation and restarts playback.
