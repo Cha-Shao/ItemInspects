@@ -1,0 +1,26 @@
+plugins { id 'net.neoforged.moddev' version '2.0.148' }
+def minecraftVersion = providers.gradleProperty('minecraft_version').get()
+group = 'dev.iteminspects'
+version = "1.0.1+${minecraftVersion}"
+base { archivesName = 'item-inspects-neoforge' }
+layout.buildDirectory = file("build/${minecraftVersion}")
+java { sourceCompatibility = JavaVersion.VERSION_21; targetCompatibility = JavaVersion.VERSION_21; withSourcesJar() }
+neoForge {
+    enable { version = providers.gradleProperty('neoforge_version').get(); disableRecompilation = true }
+    mods { item_inspects { sourceSet sourceSets.main } }
+}
+apply from: '../neoforge-common.gradle'
+
+// Run against the exact Minecraft and FML bootstrap APIs from issue #2.
+if (minecraftVersion == '1.21.8') {
+    def checks = tasks.named('compileCompatibilityChecks', JavaCompile) {
+        source file('../../tools/NeoForgeReloadCheck.java')
+    }
+    tasks.register('verifyClientReload', JavaExec) {
+        dependsOn checks
+        classpath = files(checks.get().destinationDirectory, sourceSets.main.runtimeClasspath)
+        mainClass = 'NeoForgeReloadCheck'
+        workingDir = layout.buildDirectory.get().asFile
+    }
+    check.dependsOn 'verifyClientReload'
+}

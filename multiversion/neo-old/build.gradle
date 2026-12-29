@@ -1,0 +1,10 @@
+plugins { id 'net.neoforged.gradle.userdev' version '7.1.39' }
+def minecraftVersion = providers.gradleProperty('minecraft_version').get()
+group = 'dev.iteminspects'
+version = "1.0.1+${minecraftVersion}"
+base { archivesName = 'item-inspects-neoforge' }
+layout.buildDirectory = file("build/${minecraftVersion}")
+java { toolchain.languageVersion = JavaLanguageVersion.of(21); withSourcesJar() }
+dependencies { implementation "net.neoforged:neoforge:${providers.gradleProperty('neoforge_version').get()}" }
+apply from: '../neoforge-common.gradle'
+jar { manifest.attributes('MixinConfigs':'item_inspects.compat.mixins.json') }

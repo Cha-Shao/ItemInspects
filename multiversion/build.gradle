@@ -1,0 +1,48 @@
+plugins { id 'fabric-loom' version '1.11.8' }
+
+def minecraftVersion = providers.gradleProperty('minecraft_version').getOrElse('1.20.1')
+def javaVersion = minecraftVersion.tokenize('.').take(3).with { it[1].toInteger() >= 21 || (it[1] == '20' && it[2].toInteger() >= 5) } ? 21 : 17
+layout.buildDirectory = file("build/${minecraftVersion}")
+group = 'dev.iteminspects'
+version = "1.0.1+${minecraftVersion}"
+base { archivesName = 'item-inspects-fabric' }
+repositories { mavenCentral() }
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraftVersion}"
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.20.1'
+}
+java {
+    sourceCompatibility = JavaVersion.toVersion(javaVersion)
+    targetCompatibility = JavaVersion.toVersion(javaVersion)
+    withSourcesJar()
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = javaVersion }
+def generatedJava = layout.buildDirectory.dir('generated/java')
+tasks.register('generateCompatibilitySources', Exec) {
+    inputs.dir('../compat/src/main/java')
+    inputs.dir('../shared-client/src/main/java')
+    inputs.file('../tools/generate-compat.mjs')
+    inputs.property('minecraft', minecraftVersion)
+    outputs.dir(generatedJava)
+    commandLine 'node', '../tools/generate-compat.mjs', minecraftVersion, generatedJava.get().asFile.absolutePath
+}
+compileJava.dependsOn 'generateCompatibilitySources'
+sourcesJar.dependsOn 'generateCompatibilitySources'
+sourceSets.main {
+    java.srcDirs = ['../common/src/main/java', generatedJava, '../fabric/src/main/java']
+    resources.srcDirs = ['src/main/resources', '../fabric/src/main/resources']
+    resources.exclude { it.file == project.file('../fabric/src/main/resources/fabric.mod.json') }
+}
+processResources {
+    from('../shared-client/src/main/resources') { exclude 'item_inspects.mixins.json'; exclude 'assets/item_inspects/inspects/**' }
+    from('../LICENSE')
+    from('../authoring/resourcepack/assets/item_inspects/inspects') {
+        into 'assets/item_inspects/inspects'
+    }
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+    filesMatching('fabric.mod.json') { expand version: project.version, minecraft: minecraftVersion, java: javaVersion }
+    filesMatching('item_inspects.compat.mixins.json') { filter { it.replace('JAVA_17', "JAVA_${javaVersion}") } }
+    filesMatching('item_inspects.fabric.mixins.json') { filter { it.replace('JAVA_25', "JAVA_${javaVersion}") } }
+}
+apply from: 'verification.gradle'

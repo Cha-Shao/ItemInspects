@@ -3,13 +3,15 @@
 ![iron_hoe animation](./docs/showcase1.gif)
 ![apple animation](./docs/showcase2.gif)
 
-[简体中文](README.md) | [English](README.en.md) · 1.0.0
+[简体中文](README.md) | [English](README.en.md) · 1.0.1
 
-为 Minecraft Java 26.3 制作的客户端物品检视模组，提供 Fabric 和 NeoForge 两个版本。使用配套 Blockbench 插件制作第一人称动画，按 **R** 播放；再次按 R 会重新抽取动画并从头播放。
+为 Minecraft Java 1.20.1 至 26.3 制作的客户端物品检视模组，提供 Fabric 和 NeoForge 两个版本。使用配套 Blockbench 插件制作第一人称动画，按 **R** 播放；再次按 R 会重新抽取动画并从头播放。
 
 本项目不是 Minecraft 官方产品，未经 Mojang 或 Microsoft 批准，亦不与其关联。
 
 ## 从哪里开始
+
+[下载 1.0.1](https://github.com/Cha-Shao/ItemInspects/releases/tag/1.0.1)。请按游戏版本和加载器选择一个 JAR。自行编译请参阅[多版本构建指南](docs/multiversion.md)。
 
 - 只想安装模组：[安装与使用](docs/installation.md)。
 - 想制作动画：[创作流程](docs/authoring.md)，从安装 BB 插件开始。

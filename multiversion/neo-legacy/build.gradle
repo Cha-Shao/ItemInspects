@@ -1,0 +1,16 @@
+plugins { id 'net.neoforged.moddev.legacyforge' version '2.0.148' }
+group = 'dev.iteminspects'
+version = '1.0.1+1.20.1'
+base { archivesName = 'item-inspects-neoforge' }
+java { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17; withSourcesJar() }
+legacyForge {
+    enable { neoForgeVersion = '1.20.1-47.1.106'; disableRecompilation = true }
+    mods { item_inspects { sourceSet sourceSets.main } }
+}
+apply from: '../neoforge-common.gradle'
+dependencies { annotationProcessor 'org.spongepowered:mixin:0.8.5:processor' }
+mixin {
+    add sourceSets.main, 'item_inspects.refmap.json'
+    config 'item_inspects.compat.mixins.json'
+}
+jar { manifest.attributes('MixinConfigs':'item_inspects.compat.mixins.json') }

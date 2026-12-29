@@ -6,9 +6,9 @@ param(
 $ErrorActionPreference='Stop'
 if(-not $JdkHome){throw 'Set JAVA_HOME to JDK 25 or pass -JdkHome.'}
 $projectRoot=Split-Path -Parent $PSScriptRoot
-$versionMatch=[regex]::Match((Get-Content -LiteralPath (Join-Path $projectRoot 'build.gradle') -Raw), "(?m)^\s*version\s*=\s*'([^']+)'")
+$versionMatch=[regex]::Match((Get-Content -LiteralPath (Join-Path $projectRoot 'build.gradle') -Raw), "(?m)^ext\.modVersion\s*=\s*'([^']+)'")
 if(-not $versionMatch.Success){throw 'Missing project version in build.gradle'}
-$modVersion=$versionMatch.Groups[1].Value
+$modVersion=$versionMatch.Groups[1].Value+'+26.3'
 $versionRoot=Join-Path (Join-Path $MinecraftRoot 'versions') $VersionFolder
 $versionFile=Join-Path $versionRoot ($VersionFolder+'.json')
 $clientJar=Join-Path $versionRoot ($VersionFolder+'.jar')
@@ -24,6 +24,18 @@ $dist=Join-Path $MinecraftRoot 'libraries\net\neoforged\mergetool\2.0.0\mergetoo
 if(-not(Test-Path -LiteralPath $dist)){$dist=Join-Path $cache 'mergetool-2.0.0-api.jar';if(-not(Test-Path -LiteralPath $dist)){Invoke-WebRequest -Uri 'https://maven.neoforged.net/releases/net/neoforged/mergetool/2.0.0/mergetool-2.0.0-api.jar' -OutFile $dist -TimeoutSec 90}}
 $classpath=[Collections.Generic.List[string]]::new()
 $classpath.Add($clientJar);$classpath.Add($fml);$classpath.Add($dist)
+# Compile the NeoForge client event handler against the same API as the Gradle build.
+foreach($relative in @('net/neoforged/bus/8.0.5/bus-8.0.5.jar',
+                       'net/neoforged/neoforge/26.3.0.118/neoforge-26.3.0.118-universal.jar')){
+    $library=Join-Path (Join-Path $MinecraftRoot 'libraries') $relative
+    if(-not(Test-Path -LiteralPath $library)){
+        $library=Join-Path $cache (Split-Path -Leaf $relative)
+        if(-not(Test-Path -LiteralPath $library)){
+            Invoke-WebRequest -Uri "https://maven.neoforged.net/releases/$relative" -OutFile $library -TimeoutSec 90
+        }
+    }
+    $classpath.Add($library)
+}
 foreach($lib in $metadata.libraries){
     $relative=$lib.downloads.artifact.path
     if(-not $relative){$n=$lib.name.Split(':');$relative=$n[0].Replace('.','/')+'/'+$n[1]+'/'+$n[2]+'/'+$n[1]+'-'+$n[2]+'.jar'}
@@ -66,7 +78,7 @@ foreach($loader in @('fabric','neoforge')){
     $noticePath=Join-Path $projectRoot 'NOTICE'
     if(Test-Path -LiteralPath $noticePath){Copy-Item -LiteralPath $noticePath -Destination $stage}
     $file=if($loader -eq 'fabric'){Join-Path $stage 'fabric.mod.json'}else{Join-Path $stage 'META-INF\neoforge.mods.toml'}
-    $text=(Get-Content -LiteralPath $file -Raw).Replace('${version}',$modVersion)
+    $text=(Get-Content -LiteralPath $file -Raw).Replace('${version}',$modVersion).Replace('${minecraft}','26.3').Replace('${neoforge}','26.3.0.118')
     Set-Content -LiteralPath $file -Value $text -Encoding utf8NoBOM
     $artifact=Join-Path $output ('item-inspects-'+$loader+'-'+$modVersion+'.jar')
     & $jarTool --create --file $artifact -C $stage .

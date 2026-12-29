@@ -6,13 +6,17 @@ sourceSets.main {
     resources.srcDirs += ['../shared-client/src/main/resources']
 }
 neoForge {
-    version = '26.3.0.118'
+    version = providers.gradleProperty('neoforge_version').getOrElse('26.3.0.118')
     runs { client { client() } }
     mods { item_inspects { sourceSet sourceSets.main } }
 }
 processResources {
     inputs.property 'version', project.version
-    filesMatching('META-INF/neoforge.mods.toml') { expand version: project.version }
+    def gameVersion = providers.gradleProperty('minecraft_version').getOrElse('26.3')
+    def loaderVersion = providers.gradleProperty('neoforge_version').getOrElse('26.3.0.118')
+    inputs.property 'minecraft', gameVersion
+    inputs.property 'neoforge', loaderVersion
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: project.version, minecraft: gameVersion, neoforge: loaderVersion }
 }
 
 // Overlay the selected authoring resource pack when packaging the mod.
@@ -32,3 +36,5 @@ processResources {
 
 // Include project license and authorship in distributed artifacts.
 processResources { from(rootProject.file("LICENSE")); from(rootProject.file("NOTICE")) }
+apply from: rootProject.file('multiversion/modern-compat.gradle')
+apply from: rootProject.file('multiversion/verification.gradle')

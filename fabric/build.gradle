@@ -1,7 +1,7 @@
 plugins { id 'net.fabricmc.fabric-loom' }
 base { archivesName = 'item-inspects-fabric' }
 dependencies {
-    minecraft 'com.mojang:minecraft:26.3'
+    minecraft 'com.mojang:minecraft:' + providers.gradleProperty('minecraft_version').getOrElse('26.3')
     implementation 'net.fabricmc:fabric-loader:0.20.1'
 }
 java { toolchain.languageVersion = JavaLanguageVersion.of(25); withSourcesJar() }
@@ -11,7 +11,9 @@ sourceSets.main {
 }
 processResources {
     inputs.property 'version', project.version
-    filesMatching('fabric.mod.json') { expand version: project.version }
+    def gameVersion = providers.gradleProperty('minecraft_version').getOrElse('26.3')
+    inputs.property 'minecraft', gameVersion
+    filesMatching('fabric.mod.json') { expand([version: project.version, minecraft: gameVersion]) { escapeBackslash = true } }
 }
 
 // Overlay the selected authoring resource pack when packaging the mod.
@@ -31,3 +33,5 @@ processResources {
 
 // Include project license and authorship in distributed artifacts.
 processResources { from(rootProject.file("LICENSE")); from(rootProject.file("NOTICE")) }
+apply from: rootProject.file('multiversion/modern-compat.gradle')
+apply from: rootProject.file('multiversion/verification.gradle')

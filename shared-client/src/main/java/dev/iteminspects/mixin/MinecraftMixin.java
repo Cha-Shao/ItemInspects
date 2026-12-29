@@ -9,8 +9,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(Minecraft.class)
 public abstract class MinecraftMixin {
-    @Inject(method="<init>",at=@At("TAIL"))
-    private void itemInspects$resourceReload(CallbackInfo ci) {InspectClient.registerResourceReload((Minecraft)(Object)this);}
     @Inject(method="tick",at=@At("TAIL"))
     private void itemInspects$tick(CallbackInfo ci) {InspectClient.tick((Minecraft)(Object)this);}
 }

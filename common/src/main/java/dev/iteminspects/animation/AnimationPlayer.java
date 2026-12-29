@@ -56,7 +56,7 @@ public final class AnimationPlayer {
             tracks = Map.copyOf(tracks);
             for (var track : tracks.values())
                 for (var channel : List.of(track.position(), track.rotation()))
-                    if (!channel.isEmpty() && channel.getLast().time() > lengthSeconds)
+                    if (!channel.isEmpty() && channel.get(channel.size()-1).time() > lengthSeconds)
                         throw new IllegalArgumentException("Keyframe exceeds clip length");
         }
     }
@@ -82,7 +82,7 @@ public final class AnimationPlayer {
     private double elapsed(long nowNanos) { return Math.max(0, (nowNanos - startNanos) / 1_000_000_000.0); }
     public static Vec3 sampleChannel(List<Keyframe> keys, double time) {
         if (keys.isEmpty()) return Vec3.ZERO;
-        if (time <= keys.getFirst().time()) return keys.getFirst().value();
+        if (time <= keys.get(0).time()) return keys.get(0).value();
         for (int i = 1; i < keys.size(); i++) {
             var right = keys.get(i);
             if (time < right.time()) {
@@ -101,12 +101,13 @@ public final class AnimationPlayer {
                 return left.value().lerp(right.value(), t);
             }
         }
-        return keys.getLast().value();
+        return keys.get(keys.size()-1).value();
     }
     private static double catmull(double p0,double p1,double p2,double p3,double t) {
         double v0=(p2-p0)*.5,v1=(p3-p1)*.5,t2=t*t,t3=t2*t;
         return (2*p1-2*p2+v0+v1)*t3+(-3*p1+3*p2-2*v0-v1)*t2+v0*t+p1;
     }
+    private static double clamp(double value,double min,double max) {return Math.min(max,Math.max(min,value));}
     private static double axis(Vec3 v,int axis) {return axis==0?v.x():axis==1?v.y():v.z();}
     private static double cubic(double p0,double p1,double p2,double p3,double t) {
         double inverse=1-t;
@@ -115,8 +116,8 @@ public final class AnimationPlayer {
     /** Matches Blockbench getBezierLerp: 200-segment curve, two nearest time samples. */
     private static double bezier(Keyframe left,Keyframe right,double time,int axis) {
         double gap=right.time()-left.time(),p0=axis(left.value(),axis),p3=axis(right.value(),axis);
-        double x1=left.time()+Math.clamp(axis(left.handles().rightTime(),axis),0,gap);
-        double x2=right.time()+Math.clamp(axis(right.handles().leftTime(),axis),-gap,0);
+        double x1=left.time()+clamp(axis(left.handles().rightTime(),axis),0,gap);
+        double x2=right.time()+clamp(axis(right.handles().leftTime(),axis),-gap,0);
         double p1=p0+axis(left.handles().rightValue(),axis),p2=p3+axis(right.handles().leftValue(),axis);
         int first=-1,second=-1;double firstDiff=Double.POSITIVE_INFINITY,secondDiff=Double.POSITIVE_INFINITY;
         for(int i=0;i<=200;i++) {
@@ -127,6 +128,6 @@ public final class AnimationPlayer {
         double a=first/200.0,b=second/200.0;
         double xa=cubic(left.time(),x1,x2,right.time(),a),xb=cubic(left.time(),x1,x2,right.time(),b);
         double ya=cubic(p0,p1,p2,p3,a),yb=cubic(p0,p1,p2,p3,b);
-        return ya+(yb-ya)*Math.clamp((time-xa)/(xb-xa),0,1);
+        return ya+(yb-ya)*clamp((time-xa)/(xb-xa),0,1);
     }
 }

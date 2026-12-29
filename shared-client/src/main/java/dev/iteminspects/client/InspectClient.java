@@ -7,7 +7,6 @@ import dev.iteminspects.animation.*;
 import net.minecraft.client.*;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.server.packs.resources.ReloadableResourceManager;
 import net.minecraft.server.packs.resources.ResourceManagerReloadListener;
 
 public final class InspectClient {
@@ -19,9 +18,11 @@ public final class InspectClient {
     private static ItemStack held = ItemStack.EMPTY;
     private static ItemStack heldOffhand = ItemStack.EMPTY;
     private InspectClient() {}
-    public static void registerResourceReload(Minecraft minecraft) {
-        if(minecraft.getResourceManager() instanceof ReloadableResourceManager resources)
-            resources.registerReloadListener((ResourceManagerReloadListener) manager -> minecraft.execute(() -> {cancel();REPOSITORY.invalidate();}));
+    public static ResourceManagerReloadListener reloadListener() {
+        return manager -> {
+            cancel();
+            REPOSITORY.invalidate();
+        };
     }
     public static void tick(Minecraft minecraft) {
         boolean inspect = false;

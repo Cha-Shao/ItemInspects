@@ -2,12 +2,12 @@
 
 ## 安装模组
 
-准备 Minecraft Java **26.3** 和对应加载器：
+在 [GitHub Release](https://github.com/Cha-Shao/ItemInspects/releases/tag/1.0.1) 中选择与游戏版本、加载器完全匹配的文件。支持 Minecraft Java 1.20.1 至 26.3，Java 和 NeoForge 版本可查阅[版本表](../multiversion/versions.json)。下表以 Minecraft 26.3 为例。
 
 | 游戏环境 | 使用的文件 | 当前构建目标 |
 | --- | --- | --- |
-| Fabric | `item-inspects-fabric-1.0.0+26.3.jar` | Fabric Loader 0.20.1 |
-| NeoForge | `item-inspects-neoforge-1.0.0+26.3.jar` | NeoForge 26.3.0.118 |
+| Fabric | `item-inspects-fabric-1.0.1+26.3.jar` | Fabric Loader 0.20.1 |
+| NeoForge | `item-inspects-neoforge-1.0.1+26.3.jar` | NeoForge 26.3.0.118 |
 
 把与你的加载器匹配的一份 JAR 放入游戏实例的 `mods` 文件夹，然后重启游戏。不要同时安装两个版本。这是客户端模组；Fabric 版当前不依赖 Fabric API。自行构建的文件位于项目 `build/libs`；Gradle 构建产物位于各加载器的 `build/libs`。
 

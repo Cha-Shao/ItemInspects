@@ -1,4 +1,5 @@
 {
   "key.item_inspects.inspect": "检视手中物品",
-  "key.category.item_inspects.general": "物品检视"
+  "key.category.item_inspects.general": "物品检视",
+  "key.categories.item_inspects": "物品检视"
 }

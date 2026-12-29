@@ -28,7 +28,7 @@ public final class AnimationPool {
         if (ticket < defaultWeight) return fallback;
         ticket -= defaultWeight;
         for (var animation : variants) {if (ticket < animation.weight()) return animation;ticket -= animation.weight();}
-        return variants.isEmpty() ? fallback : variants.getLast();
+        return variants.isEmpty() ? fallback : variants.get(variants.size()-1);
     }
     public double totalWeight() {return total;}
 }

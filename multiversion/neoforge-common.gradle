@@ -1,0 +1,55 @@
+def repoRoot = rootProject.projectDir.parentFile.parentFile
+def minecraftVersion = providers.gradleProperty('minecraft_version').getOrElse('1.20.1')
+def javaVersion = minecraftVersion.startsWith('1.20.') && minecraftVersion.tokenize('.')[2].toInteger() < 5 ? 17 : 21
+def generatedJava = layout.buildDirectory.dir('generated/java')
+tasks.register('generateCompatibilitySources', Exec) {
+    inputs.dir(new File(repoRoot,'compat/src/main/java'))
+    inputs.dir(new File(repoRoot,'shared-client/src/main/java'))
+    inputs.file(new File(repoRoot,'neoforge/src/main/java/dev/iteminspects/neoforge/ItemInspectsNeoForge.java'))
+    inputs.file(new File(repoRoot,'tools/generate-compat.mjs'))
+    inputs.property('minecraft', minecraftVersion)
+    outputs.dir(generatedJava)
+    commandLine 'node', new File(repoRoot,'tools/generate-compat.mjs'), minecraftVersion, generatedJava.get().asFile.absolutePath, 'neoforge'
+}
+apply from: new File(repoRoot,'multiversion/verification.gradle')
+compileJava.dependsOn 'generateCompatibilitySources'
+sourcesJar.dependsOn 'generateCompatibilitySources'
+sourceSets.main {
+    java.srcDirs = [new File(repoRoot,'common/src/main/java'), generatedJava]
+    resources.srcDirs = []
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = javaVersion }
+processResources {
+    inputs.property('version', project.version)
+    inputs.property('minecraft', minecraftVersion)
+    from(new File(repoRoot,'shared-client/src/main/resources')) { exclude 'item_inspects.mixins.json'; exclude 'assets/item_inspects/inspects/**' }
+    from(new File(repoRoot,'authoring/resourcepack/assets/item_inspects/inspects')) { into 'assets/item_inspects/inspects' }
+    from(new File(repoRoot,'LICENSE'))
+    from(new File(repoRoot,'multiversion/src/main/resources/item_inspects.compat.mixins.json')) {
+        filter { it.replace('JAVA_17', "JAVA_${javaVersion}") }
+        if(minecraftVersion == '1.20.1') filter { it.replace('"required": true,', '"required": true, "refmap": "item_inspects.refmap.json",') }
+    }
+    doLast {
+        def legacy = minecraftVersion == '1.20.1'
+        def fileName = javaVersion == 17 ? 'mods.toml' : 'neoforge.mods.toml'
+        def target = new File(destinationDir, "META-INF/${fileName}")
+        target.parentFile.mkdirs()
+        target.text = """modLoader="javafml"
+loaderVersion="[1,)"
+license="AGPL-3.0-only"
+[[mods]]
+modId="item_inspects"
+version="${project.version}"
+displayName="Item Inspects"
+authors="Cha_Shao"
+displayTest="IGNORE_ALL_VERSION"
+description='''First-person item inspect animations authored in Blockbench. Press R to inspect your held item.'''
+[[dependencies.item_inspects]]
+modId="minecraft"
+${javaVersion == 17 ? 'mandatory=true' : 'type="required"'}
+versionRange="[${minecraftVersion}]"
+ordering="NONE"
+side="CLIENT"
+""" + (legacy ? '' : '\n[[mixins]]\nconfig="item_inspects.compat.mixins.json"\n')
+    }
+}

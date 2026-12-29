@@ -3,15 +3,17 @@
 ![iron_hoe animation](./docs/showcase1.gif)
 ![apple animation](./docs/showcase2.gif)
 
-[简体中文](README.md) | [English](README.en.md) · 1.0.0
+[简体中文](README.md) | [English](README.en.md) · 1.0.1
 
-A client-side item inspection mod for Minecraft Java 26.3, available for Fabric and NeoForge. Create first-person animations with the companion Blockbench plugin, then press **R** to inspect your held item. Pressing R again selects an animation and restarts playback.
+A client-side item inspection mod for Minecraft Java 1.20.1 through 26.3, available for Fabric and NeoForge. Create first-person animations with the companion Blockbench plugin, then press **R** to inspect your held item. Pressing R again selects an animation and restarts playback.
 
 ## Installation
 
-- Fabric: `item-inspects-fabric-1.0.0+26.3.jar` (Fabric Loader 0.20.1 or later; Fabric API is not required).
-- NeoForge: `item-inspects-neoforge-1.0.0+26.3.jar` (NeoForge 26.3.0.118 or later within Minecraft 26.3).
-- Requires Java 25. Install only the JAR matching your loader in the instance's `mods` folder, then restart the game.
+[Download 1.0.1](https://github.com/Cha-Shao/ItemInspects/releases/tag/1.0.1) and choose the JAR for your exact Minecraft version and loader. See the [version matrix](multiversion/versions.json) for Java and NeoForge versions. The following examples are for Minecraft 26.3.
+
+- Fabric: `item-inspects-fabric-1.0.1+26.3.jar` (Fabric Loader 0.20.1 or later; Fabric API is not required).
+- NeoForge: `item-inspects-neoforge-1.0.1+26.3.jar` (NeoForge 26.3.0.118 or later within Minecraft 26.3).
+- Minecraft 26.3 requires Java 25. Install only the JAR matching your loader in the instance's `mods` folder, then restart the game.
 
 English and Simplified Chinese keybinding labels follow the game's language. Change the inspect key under Options → Controls → Key Binds → Item Inspects. Attacking, using or switching items, opening a screen, or leaving first-person view cancels inspection. Items without a matching animation do nothing.
 

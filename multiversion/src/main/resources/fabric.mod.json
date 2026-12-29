@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "item_inspects",
+  "version": "${version}",
+  "name": "Item Inspects",
+  "description": "First-person item inspect animations authored in Blockbench. Press R to inspect your held item.",
+  "authors": ["Cha_Shao"],
+  "environment": "client",
+  "entrypoints": {"client": ["dev.iteminspects.fabric.ItemInspectsFabric"]},
+  "mixins": ["item_inspects.compat.mixins.json", "item_inspects.fabric.mixins.json"],
+  "depends": {"fabricloader": ">=0.20.1", "minecraft": "${minecraft}", "java": ">=${java}"},
+  "license": "AGPL-3.0-only"
+}

@@ -1,0 +1,37 @@
+File repository = rootProject.projectDir
+while(!new File(repository,'tools/CoreChecks.java').isFile()) {
+    repository = repository.parentFile
+    if(repository == null) throw new GradleException('Cannot find the Item Inspects repository root')
+}
+configurations { compatibilityAudit }
+repositories { mavenCentral() }
+dependencies {
+    compatibilityAudit 'org.ow2.asm:asm-tree:9.9.1'
+    compatibilityAudit 'org.slf4j:slf4j-api:2.0.17'
+    compatibilityAudit 'org.slf4j:slf4j-nop:2.0.17'
+}
+def verificationClasses = layout.buildDirectory.dir('verification-classes')
+// The legacy development classpath contains an old SLF4J API and a newer Log4j
+// provider. Use a consistent, silent logger for standalone checks only.
+def verificationClasspath = files(sourceSets.main.output, configurations.compatibilityAudit,
+    sourceSets.main.compileClasspath.filter { !it.name.startsWith('slf4j-') && !it.name.startsWith('log4j-slf4j') }, verificationClasses)
+tasks.register('compileCompatibilityChecks', JavaCompile) {
+    dependsOn 'classes'
+    source = files(new File(repository,'tools/CoreChecks.java'), new File(repository,'tools/MixinAudit.java'))
+    classpath = verificationClasspath
+    destinationDirectory = verificationClasses
+    options.encoding = 'UTF-8'
+}
+tasks.register('verifyMixinTargets', JavaExec) {
+    dependsOn 'compileCompatibilityChecks'
+    classpath = verificationClasspath
+    mainClass = 'MixinAudit'
+    doFirst { args = [sourceSets.main.output.classesDirs.asPath, sourceSets.main.compileClasspath.asPath] }
+}
+tasks.register('verifyAnimationCore', JavaExec) {
+    dependsOn 'compileCompatibilityChecks'
+    classpath = verificationClasspath
+    mainClass = 'CoreChecks'
+    args new File(repository,'tools/fixtures/apple.json'), new File(repository,'tools/fixtures/curve-golden.json'), new File(repository,'tools/fixtures/multi-item.json')
+}
+check.dependsOn 'verifyMixinTargets', 'verifyAnimationCore'

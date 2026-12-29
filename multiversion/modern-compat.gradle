@@ -1,0 +1,22 @@
+// 26.1/26.2 still use ItemInHandRenderer; 26.3 has a separate render-state API.
+def gameVersion = providers.gradleProperty('minecraft_version').getOrElse('26.3')
+if(gameVersion != '26.3') {
+    def generatedJava = layout.buildDirectory.dir("generated/compat-${gameVersion}")
+    tasks.register('generateCompatibilitySources', Exec) {
+        inputs.dir(rootProject.file('compat/src/main/java'))
+        inputs.dir(rootProject.file('shared-client/src/main/java'))
+        inputs.file(rootProject.file('tools/generate-compat.mjs'))
+        inputs.property('minecraft', gameVersion)
+        outputs.dir(generatedJava)
+        commandLine 'node', rootProject.file('tools/generate-compat.mjs'), gameVersion, generatedJava.get().asFile.absolutePath, 'shared'
+    }
+    compileJava.dependsOn 'generateCompatibilitySources'
+    sourcesJar.dependsOn 'generateCompatibilitySources'
+    sourceSets.main.java.setSrcDirs([rootProject.file('common/src/main/java'), generatedJava, file('src/main/java')])
+    processResources {
+        exclude 'item_inspects.mixins.json'
+        from(rootProject.file('multiversion/src/main/resources/item_inspects.compat.mixins.json')) { filter { it.replace('JAVA_17', 'JAVA_25') } }
+        filesMatching('fabric.mod.json') { filter { it.replace('item_inspects.mixins.json', 'item_inspects.compat.mixins.json') } }
+        filesMatching('META-INF/neoforge.mods.toml') { filter { it.replace('item_inspects.mixins.json', 'item_inspects.compat.mixins.json') } }
+    }
+}

@@ -17,13 +17,13 @@ config="item_inspects.mixins.json"
 [[dependencies.item_inspects]]
 modId="neoforge"
 type="required"
-versionRange="[26.3.0.118,)"
+versionRange="[${neoforge},)"
 ordering="NONE"
 side="CLIENT"
 
 [[dependencies.item_inspects]]
 modId="minecraft"
 type="required"
-versionRange="[26.3,26.4)"
+versionRange="[${minecraft}]"
 ordering="NONE"
 side="CLIENT"

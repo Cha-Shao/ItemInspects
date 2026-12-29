@@ -26,6 +26,8 @@
 
 ## Gradle 构建
 
+从 1.20.1 起的 Fabric／NeoForge 逐版本构建使用 [多版本构建指南](multiversion.md) 和 `tools/build-versions.py`。下面的根目录 Gradle 命令默认仍构建 26.3。
+
 在项目根目录运行：
 
 ```powershell
@@ -34,7 +36,7 @@
 
 对应产物通常位于 `fabric/build/libs` 与 `neoforge/build/libs`。版本号当前在根目录 `build.gradle`，加载器版本在各子项目构建脚本中。
 
-**验证状态：**目前已验证的是下面的本地构建路线。Gradle 路线在开发环境中曾受下载和连接问题影响，尚未完成端到端验证；不要把两条路线都写成已经验收。NeoForge 客户端完整启动和游戏视觉验证也需要继续补充。
+**验证状态：**多版本 Gradle 路线已完成矩阵内各目标的编译、动画核心、Mixin 静态检查和 JAR 检查；下面的本地构建路线也已验证。逐版本客户端启动、游戏视觉效果和其他渲染模组兼容性仍需补充，构建通过不表示这些运行测试已经完成。
 
 ## 使用已有游戏依赖构建（Windows）
 
@@ -51,13 +53,13 @@
 ./tools/test-local.ps1
 ```
 
-`MinecraftRoot` 下必须有 `versions` 和 `libraries`，`VersionFolder` 指向对应版本文件夹。默认 MinecraftRoot 为 %APPDATA%/.minecraft，JdkHome 取 JAVA_HOME；非标准安装请显式传参。缺失的编译期 FML / mergetool 依赖会下载到 `.build-cache`。
+`MinecraftRoot` 下必须有 `versions` 和 `libraries`，`VersionFolder` 指向对应版本文件夹。默认 MinecraftRoot 为 %APPDATA%/.minecraft，JdkHome 取 JAVA_HOME；非标准安装请显式传参。缺失的编译期 FML、mergetool、NeoForge 和事件总线依赖会下载到 `.build-cache`。
 
 本地构建产物：
 
 ```text
-build/libs/item-inspects-fabric-0.2.0+26.3.jar
-build/libs/item-inspects-neoforge-0.2.0+26.3.jar
+build/libs/item-inspects-fabric-1.0.1+26.3.jar
+build/libs/item-inspects-neoforge-1.0.1+26.3.jar
 ```
 
 `test-local.ps1` 使用上一次本地构建记录，因此先构建再测试。它检查解析、随机分配、重播、插值、结束边界和多物品父子变换，不代替游戏启动测试。
